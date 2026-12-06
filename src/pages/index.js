@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import clsx from 'clsx';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
+import Head from '@docusaurus/Head';
 import styles from './index.module.css';
 
 function HomepageHeader() {
@@ -9,7 +10,7 @@ function HomepageHeader() {
   return (
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
-        <h1 className="hero__title">Hi, I'm Allen 👋</h1>
+        <h1 className="hero__title" aria-label="Hi, I'm UUBOY (uuboyscy)">Hi, I'm UUBOY 👋</h1>
         <p className="hero__subtitle">Expert in Data Engineering | Cloud Data Architecture | Data Governance</p>
         <p align="center">
           <a href="https://www.linkedin.com/in/chengyou-shi/">
@@ -20,6 +21,23 @@ function HomepageHeader() {
           </a>
           <img src="https://komarev.com/ghpvc/?username=uuboyscy&style=for-the-badge" alt="Profile Views" />
         </p>
+        <div style={{ marginTop: '20px', textAlign: 'center' }}>
+          <input
+            placeholder="Search here"
+            id="searchWidgetTrigger"
+            style={{
+              padding: '12px 20px',
+              fontSize: '16px',
+              borderRadius: '25px',
+              border: 'none',
+              width: '100%',
+              maxWidth: '400px',
+              outline: 'none',
+              boxShadow: '0 4px 6px rgba(0,0,0,0.3)',
+              color: '#333'
+            }}
+          />
+        </div>
       </div>
     </header>
   );
@@ -221,8 +239,15 @@ function ExperienceSection() {
 export default function Home() {
   return (
     <Layout
-      title="UUBOYSCY.DEV"
-      description="Expert Data Engineer specializing in cloud-native solutions, scalable data pipelines, and modern architectures.">
+      title="uuboy (uuboyscy) | Data Engineering Logs"
+      description="Personal tech logs and portfolio of UUBOY (uuboyscy / Allen Shi). Expert Data Engineer specializing in cloud-native data architecture, scalable pipelines, and data governance.">
+      <Head>
+        <script src="https://cloud.google.com/ai/gen-app-builder/client?hl=en_US"></script>
+      </Head>
+      <gen-search-widget
+        configId="99af756c-88aa-429e-ad53-ff640db4ff21"
+        triggerId="searchWidgetTrigger">
+      </gen-search-widget>
       <HomepageHeader />
       <main>
         <AboutMeSection />

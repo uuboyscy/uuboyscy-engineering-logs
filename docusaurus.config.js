@@ -1,5 +1,5 @@
 // @ts-check
-import {themes as prismThemes} from 'prism-react-renderer';
+import { themes as prismThemes } from 'prism-react-renderer';
 
 const config = {
   title: 'UUBOYSCY ENGINEERING LOGS', // Update the title
@@ -34,6 +34,7 @@ const config = {
       {
         docs: {
           sidebarPath: require.resolve('./sidebars.js'),
+          exclude: ['**/10_Scrapy Guide.md', '**/11_Scrapy Pipeline.md'],
         },
         blog: {
           showReadingTime: true,
@@ -43,12 +44,16 @@ const config = {
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },
+        gtag: {
+          trackingID: 'G-JF6RDBGGTJ',
+          anonymizeIP: true,
+        },
       },
     ],
   ],
 
   themeConfig: {
-    image: 'img/docusaurus-social-card.jpg',
+    image: 'img/icons/icon-512.png',
     colorMode: {
       defaultMode: 'dark', // Set the default mode to dark
       disableSwitch: false, // Allow users to switch between light and dark mode
@@ -57,7 +62,7 @@ const config = {
     navbar: {
       title: 'UUBOYSCY ENGINEERING LOGS',
       logo: {
-        alt: 'My Tech Blog Logo',
+        alt: 'UUBOYSCY Engineering Logs logo',
         src: 'img/logo.svg',
       },
       items: [
@@ -67,7 +72,7 @@ const config = {
           position: 'left',
           label: 'Docs',
         },
-        {to: '/blog', label: 'Blog', position: 'left'},
+        { to: '/blog', label: 'Blog', position: 'left' },
         {
           type: 'localeDropdown', // Enables the language switcher
           position: 'right', // Position in the navbar
@@ -133,10 +138,33 @@ const config = {
       darkTheme: prismThemes.dracula,
     },
     metadata: [
-      { name: 'keywords', content: ' uuboy, scy, uuboyscy, data engineering, big data, Python, Java, consulting' },
+      { name: 'author', content: 'UUBOY (uuboyscy / 施丞優)' },
+      { name: 'keywords', content: 'data engineering, big data, Python, Java, cloud architecture, consulting' },
     ],
   },
   headTags: [
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'manifest',
+        href: '/site.webmanifest',
+      },
+    },
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'apple-touch-icon',
+        sizes: '192x192',
+        href: '/img/icons/apple-touch-icon.png',
+      },
+    },
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'theme-color',
+        content: '#172235',
+      },
+    },
     // Declare a <link> preconnect tag
     {
       tagName: 'link',
@@ -153,14 +181,30 @@ const config = {
       },
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org/',
-        '@type': 'Organization',
-        name: 'uuboyscy',
-        url: 'https://docs.uuboyscy.dev',
-        logo: 'https://docs.uuboyscy.dev/zh-Hant/img/logo.svg',
-        sameAs: [
-          'https://github.com/uuboyscy',
+        '@graph': [
+          {
+            '@type': 'Person',
+            '@id': 'https://docs.uuboyscy.dev/#person',
+            name: 'UUBOY',
+            alternateName: ['uuboy', 'uuboyscy', 'Allen Shi', '施丞優'],
+            url: 'https://docs.uuboyscy.dev',
+            jobTitle: 'Data Engineering Expert',
+            sameAs: [
+              'https://github.com/uuboyscy',
+              'https://www.linkedin.com/in/chengyou-shi/',
+              'https://www.tibame.com/teacher/uuboyscy',
+            ],
+            description: 'Data engineer specializing in scalable pipelines, cloud data architecture, and data governance.',
+          },
+          {
+            '@type': 'WebSite',
+            '@id': 'https://docs.uuboyscy.dev/#website',
+            url: 'https://docs.uuboyscy.dev',
+            name: 'UUBOY Engineering Logs',
+            alternateName: ['uuboy', 'uuboyscy', 'UUBOYSCY ENGINEERING LOGS'],
+            publisher: { '@id': 'https://docs.uuboyscy.dev/#person' },
+          },
         ],
-        description: 'uuboyscy is a data engineering consulting company specializing in big data, data pipeline, and analytics solutions.',
       }),
     },
   ],
