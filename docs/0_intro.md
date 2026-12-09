@@ -14,7 +14,7 @@ Welcome to the UUBOYSCY Engineering Logs documentation! This site is dedicated t
 
 ## Getting Started
 
-To get started, check out our [documentation](/docs/0_intro.md) and explore the various sections. If you are new to data engineering, we recommend starting with the basics and gradually progressing to more advanced topics.
+Start with [Git setup and version control](./Git/Git%20Commands/01_Version_Control_and_Git_Setup.md) or explore the [Docker tutorial](./Docker/docker-tutorial/intro.md). Use the sidebar to browse more topics.
 
 Happy learning!
 
