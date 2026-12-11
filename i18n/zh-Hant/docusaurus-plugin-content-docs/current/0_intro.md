@@ -14,7 +14,7 @@ description: 歡迎來到 UUBOYSCY Engineering Logs 技術文件。探索數據�
 
 ## 開始使用
 
-想要開始學習，請瀏覽我們的[技術文件](/docs/intro)並探索各個章節。如果你是剛接觸數據工程的新手，建議從基礎主題開始，再循序漸進深入更進階的內容。
+你可以先從 [Git 設定與版本控制](./Git/Git%20Commands/01_Version_Control_and_Git_Setup.md)開始，或接著閱讀 [Docker 教學](./Docker/docker-tutorial/intro.md)。更多主題可從側邊欄瀏覽。
 
 祝學習愉快！
 
