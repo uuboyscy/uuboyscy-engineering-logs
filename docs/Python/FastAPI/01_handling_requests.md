@@ -88,7 +88,7 @@ def hello_post(username: str = Form(...)):
     """
 ```
 
-Install `python-multipart` if you use form fields:
+If you installed bare `fastapi` instead of `fastapi[standard]`, install `python-multipart` to handle form fields:
 
 ```bash
 pip install python-multipart

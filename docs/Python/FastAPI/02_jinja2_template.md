@@ -6,7 +6,7 @@ sidebar_position: 3
 
 Returning long HTML strings from route functions works for small tests, but it quickly becomes hard to read and maintain. Like Flask, FastAPI can use Jinja2 templates so Python routes focus on request handling while HTML stays in separate files.
 
-Install `jinja2` (and `python-multipart` if your templates handle HTML form submissions):
+If you installed `fastapi[standard]`, both `jinja2` and `python-multipart` are already included. If you installed bare `fastapi`, install them separately:
 
 ```bash
 pip install jinja2 python-multipart
@@ -214,5 +214,5 @@ def poker(request: Request):
 ## Compare Flask vs FastAPI for Jinja2 templates
 
 - **Flask**: `render_template("file.html", ...)` is built in, and `request` is available globally.
-- **FastAPI**: Requires installing `jinja2`, configuring `Jinja2Templates(directory="templates")`, and passing `request` explicitly to `templates.TemplateResponse(...)`.
+- **FastAPI**: Uses `Jinja2Templates(directory="templates")` (included in `fastapi[standard]`, or install `jinja2` separately for bare `fastapi`), and requires passing `request` explicitly to `templates.TemplateResponse(...)`.
 - **HTML templates**: Both use Jinja2, so the template syntax (`{{ ... }}`, `{% ... %}`) is identical.

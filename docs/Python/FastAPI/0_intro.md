@@ -17,10 +17,10 @@ If you already use Flask, FastAPI feels familiar, but it helps you move faster f
 
 ## Install and run your first app
 
-Install FastAPI and Uvicorn:
+Install FastAPI (includes Uvicorn and standard dependencies):
 
 ```bash
-pip install fastapi uvicorn
+pip install "fastapi[standard]"
 ```
 
 Create `main.py`:
