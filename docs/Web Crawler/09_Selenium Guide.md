@@ -41,7 +41,7 @@ The first run may take longer as it will download the appropriate driver.
 | Enter text              | `element.send_keys("your text")`                                    |
 | Clear text field        | `element.clear()`                                                   |
 | Get text from element   | `element.text`                                                      |
-| Get/set attribute       | `element.get_attribute("href")`                                     |
+| Get attribute           | `element.get_attribute("href")`                                     |
 | Scroll to element       | `driver.execute_script("arguments[0].scrollIntoView();", element)`  |
 
 Common `By` locator options:
@@ -66,7 +66,7 @@ print(driver.title)
 driver.quit()
 ```
 
-If it opens Google and prints the title without requiring a downloaded driver, then Selenium Manager is working
+If it opens Google and prints the title without requiring a downloaded driver, then Selenium Manager is working.
 
 ---
 
@@ -86,7 +86,7 @@ Since Selenium 4.6.0, the built-in **Selenium Manager**:
 
 If you prefer to manually manage the driver (e.g. offline use):
 
-* ChromeDriver download page: [https://chromedriver.chromium.org/downloads](https://chromedriver.chromium.org/downloads)
+* ChromeDriver download page (Chrome for Testing): [https://googlechromelabs.github.io/chrome-for-testing/](https://googlechromelabs.github.io/chrome-for-testing/)
 * Be sure the version matches your installed Chrome browser
 * Add `chromedriver` to your PATH or specify the full path
 
