@@ -1,15 +1,22 @@
 #!/bin/bash
-set -x
+set -euo pipefail
 
-# Convert logo.svg to favicon.ico with extra safety measures
-# Use --export-area-page to ensure the entire viewBox is exported
-inkscape logo.svg --export-type=png --export-filename=logo_tmp.png -w 256 -h 256 --export-area-page --export-background-opacity=0
+cd "$(dirname "$0")"
+workdir=$(mktemp -d)
+trap 'rm -rf "$workdir"' EXIT
 
-# Alternative: you can also try adding padding with --export-area-snap
-# inkscape logo.svg --export-type=png --export-filename=logo_tmp.png -w 256 -h 256 --export-area-snap --export-margin=10
+# Render only from the current SVG. A failed export must never reuse logo_tmp.png.
+inkscape logo.svg --export-type=png --export-filename="$workdir/logo.png" \
+  -w 256 -h 256 --export-area-page --export-background-opacity=0
 
-convert logo_tmp.png -define icon:auto-resize=16,32,48,64,128,256 favicon.ico
+converter=convert
+if command -v magick >/dev/null; then
+  converter=magick
+fi
+"$converter" "$workdir/logo.png" -define icon:auto-resize=16,32,48,64,128,256 "$workdir/favicon.ico"
 
-# Overwrite logo.svg and favicon.ico in static/img
+cp "$workdir/logo.png" logo_tmp.png
+cp "$workdir/favicon.ico" favicon.ico
 cp logo.svg ../static/img/logo.svg
+cp logo.svg ../static/img/favicon.svg
 cp favicon.ico ../static/img/favicon.ico

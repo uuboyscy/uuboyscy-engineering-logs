@@ -1,10 +1,12 @@
 ---
-description: Welcome to UUBOYSCY Engineering Logs documentation. Explore step-by-step tutorials, best practices, and practical code examples for data engineering, cloud architecture, and software development.
+title: Documentation
+sidebar_label: Welcome to UCode
+description: Explore UCode’s step-by-step tutorials, best practices, and practical code examples for data engineering, cloud architecture, and software development.
 ---
 
-# Welcome to UUBOYSCY Engineering Logs
+# Welcome to UCode
 
-Welcome to the UUBOYSCY Engineering Logs documentation! This site is dedicated to providing comprehensive guides and tutorials on data engineering and other related topics. Whether you are a beginner or an experienced professional, you will find valuable resources to enhance your knowledge and skills.
+UCode’s guides and tutorials cover data engineering and related tools. Whether you’re just getting started or already work with data, you can follow the steps and try the code examples in your own projects.
 
 ## What You Will Find
 
