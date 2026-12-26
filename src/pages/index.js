@@ -1,12 +1,10 @@
 import React, { useEffect } from 'react';
 import clsx from 'clsx';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import Layout from '@theme/Layout';
+import HomepageLayout from '@site/src/components/HomepageLayout';
 import Head from '@docusaurus/Head';
 import styles from './index.module.css';
 
 function HomepageHeader() {
-  const { siteConfig } = useDocusaurusContext();
   return (
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
@@ -238,9 +236,9 @@ function ExperienceSection() {
 
 export default function Home() {
   return (
-    <Layout
-      title="uuboy (uuboyscy) | Data Engineering Logs"
-      description="Personal tech logs and portfolio of UUBOY (uuboyscy / Allen Shi). Expert Data Engineer specializing in cloud-native data architecture, scalable pipelines, and data governance.">
+    <HomepageLayout
+      title="UCode | Data Engineering & Programming Tutorials"
+      description="Learn data engineering and programming with UUBOY (uuboyscy / Allen Shi) on UCode. Explore cloud architecture, scalable data pipelines, and data governance.">
       <Head>
         <script src="https://cloud.google.com/ai/gen-app-builder/client?hl=en_US"></script>
       </Head>
@@ -257,6 +255,6 @@ export default function Home() {
         <ExperienceSection />
         <CertificationsSection />
       </main>
-    </Layout>
+    </HomepageLayout>
   );
 }

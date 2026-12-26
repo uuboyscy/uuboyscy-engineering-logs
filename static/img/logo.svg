@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
-  <title id="title">UUBOYSCY Engineering Logs icon</title>
-  <desc id="desc">A U-shaped data pipeline built from code-style curly braces.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">UCode</title>
+  <desc id="desc">The UCode logo features a green U formed by two curly braces, with three connected dots at its center.</desc>
   <defs>
     <linearGradient id="bg" x1="120" y1="80" x2="900" y2="950" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#172235"/>
@@ -25,15 +25,7 @@
     <path d="M698 250 H738 C778 250 800 279 800 326 V430 C800 477 820 502 860 502 C820 502 800 527 800 574 V650 C800 794 688 864 512 864"/>
   </g>
 
-  <!-- Compact data-flow symbol; intentionally secondary to the U. -->
-  <g fill="none" stroke="#d8fff0" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" opacity="0.96">
-    <path d="M512 566 V650 M512 650 L438 719 M512 650 L586 719"/>
-  </g>
-  <g fill="#d8fff0">
-    <circle cx="512" cy="550" r="38"/>
-    <circle cx="428" cy="730" r="38"/>
-    <circle cx="596" cy="730" r="38"/>
-  </g>
+  <path d="M512 385 V547 M387 668 L512 547 L637 668" stroke="#DAFFF2" stroke-width="51" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="387" cy="668" r="63" fill="#DAFFF2"/><circle cx="637" cy="668" r="63" fill="#DAFFF2"/><circle cx="512" cy="385" r="63" fill="#DAFFF2"/>
 
   <!-- Small optical highlight, kept large enough to survive downscaling. -->
   <path d="M326 250 H286" stroke="#c9ffe9" stroke-width="18" stroke-linecap="round" opacity="0.42"/>
