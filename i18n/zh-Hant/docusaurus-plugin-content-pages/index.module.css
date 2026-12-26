@@ -38,30 +38,3 @@
 .section b {
   color: var(--ifm-color-primary);
 }
-
-.certGrid {
-  display: flex;
-  justify-content: flex-start;
-  gap: 2rem;
-  margin-top: 1rem;
-}
-
-.certItem {
-  text-align: left;
-  max-width: 200px;
-}
-
-.certItem img {
-  border-radius: 8px;
-  transition: transform 0.2s;
-}
-
-.certItem img:hover {
-  transform: scale(1.05);
-}
-
-.certSection {
-  margin-top: 4rem;
-  padding-top: 2rem;
-  border-top: 1px solid var(--ifm-color-emphasis-200);
-}
