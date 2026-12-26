@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://docs.uuboyscy.dev/blog</id>
-    <title>UUBOYSCY ENGINEERING LOGS Blog</title>
+    <title>UCode</title>
     <updated>2026-05-01T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://docs.uuboyscy.dev/blog"/>
-    <subtitle>UUBOYSCY ENGINEERING LOGS Blog</subtitle>
+    <subtitle>UCode Blog</subtitle>
     <icon>https://docs.uuboyscy.dev/img/favicon.ico</icon>
     <entry>
         <title type="html"><![CDATA[Stop Thinking Like a Developer. Start Thinking Like an Architect.]]></title>

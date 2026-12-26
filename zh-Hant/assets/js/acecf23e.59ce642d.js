@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkuuboyscy_engineering_logs=globalThis.webpackChunkuuboyscy_engineering_logs||[]).push([[1903],{1912:s=>{s.exports=JSON.parse('{"blogBasePath":"/zh-Hant/blog","blogTitle":"\u90e8\u843d\u683c","authorsListPath":"/zh-Hant/blog/authors"}')}}]);
