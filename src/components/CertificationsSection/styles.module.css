@@ -1,0 +1,126 @@
+.section {
+  margin-top: 1.5rem;
+  padding: 1.5rem 0 3.5rem;
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1.125rem;
+  margin-top: 2.5rem;
+}
+
+.card {
+  --cert-link: var(--ifm-color-primary-dark);
+  --cert-issuer: #535c65;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 1.125rem;
+  min-height: 9.5rem;
+  padding: 1.375rem;
+  background: #f8f9fa;
+  border: 1px solid #dfe3e7;
+  border-radius: 0.75rem;
+}
+
+[data-theme='dark'] .card {
+  --cert-link: var(--ifm-color-primary);
+  --cert-issuer: var(--ifm-color-gray-500);
+  background: var(--ifm-card-background-color);
+  border-color: #3c3e42;
+}
+
+.card:is(:hover, :focus-visible) {
+  border-color: var(--cert-link);
+  background: color-mix(in srgb, var(--cert-link) 5%, var(--ifm-card-background-color));
+  text-decoration: none;
+}
+
+.card:is(:hover, :focus-visible) .link {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.badge {
+  width: 4.875rem;
+  height: 4.875rem;
+  object-fit: cover;
+}
+
+.details {
+  container-type: inline-size;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.issuer {
+  color: var(--cert-issuer);
+}
+
+.name {
+  margin: 0.1875rem 0 0.75rem;
+  color: var(--ifm-color-emphasis-900);
+  font-size: 1.125rem;
+  line-height: 1.32;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  color: var(--cert-link);
+  font-weight: 600;
+}
+
+/* Keep the two titles on matching lines when the longer one needs to wrap. */
+@container (max-width: 17rem) {
+  .name {
+    max-width: 10em;
+    font-size: 1.0625rem;
+  }
+}
+
+@media (max-width: 56rem) {
+  .card {
+    gap: 0.875rem;
+    padding: 1.125rem 1rem;
+  }
+
+  .badge {
+    width: min(4.875rem, 9.6vw);
+    height: auto;
+    aspect-ratio: 1;
+  }
+}
+
+@media (max-width: 44rem) {
+  .section {
+    padding: 1.25rem 0;
+  }
+
+  .grid {
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+
+  .card {
+    min-height: 7.8125rem;
+    padding: 0.875rem 0.75rem;
+    gap: 0.75rem;
+  }
+
+  .badge {
+    width: min(4.875rem, 17vw);
+  }
+
+  .details {
+    font-size: 0.8125rem;
+  }
+
+  .name {
+    margin-bottom: 0.4375rem;
+  }
+}
