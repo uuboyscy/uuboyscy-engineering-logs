@@ -1,10 +1,12 @@
 ---
-description: 歡迎來到 UUBOYSCY Engineering Logs 技術文件。探索數據工程、雲端架構與軟體開發的逐步教學、最佳實踐與實用程式碼範例。
+title: 技術文件
+sidebar_label: 歡迎來到 UCode
+description: UCode 技術文件提供數據工程、雲端架構與軟體開發的逐步教學、最佳實踐與實用程式碼範例。
 ---
 
-# 歡迎來到 UUBOYSCY Engineering Logs
+# 歡迎來到 UCode
 
-歡迎來到 UUBOYSCY Engineering Logs 技術文件！本站致力於提供關於數據工程及相關主題的完整指南與教學。無論你是初學者或具備實務經驗的專業人士，都能在這裡找到有價值的資源來強化你的知識與技能。
+UCode 收錄了數據工程與相關工具的指南和教學。無論你是剛入門，還是已有實務經驗，都可以跟著步驟動手做，把程式碼範例用在自己的專案裡。
 
 ## 你可以在這裡找到什麼
 

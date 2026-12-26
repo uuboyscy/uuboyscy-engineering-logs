@@ -1,11 +1,9 @@
 import React, { useEffect } from 'react';
 import clsx from 'clsx';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import Layout from '@theme/Layout';
+import HomepageLayout from '@site/src/components/HomepageLayout';
 import styles from './index.module.css';
 
 function HomepageHeader() {
-  const { siteConfig } = useDocusaurusContext();
   return (
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
@@ -219,9 +217,9 @@ function ExperienceSection() {
 
 export default function Home() {
   return (
-    <Layout
-      title="uuboy (uuboyscy) | Data Engineering Logs"
-      description="UUBOY (uuboyscy / 施丞優) 的工程日誌與個人網站。專注於雲端數據架構、Data Pipeline 與數據治理的數據工程專家。">
+    <HomepageLayout
+      title="UCode｜數據工程與程式設計教學"
+      description="在 UCode 跟著 UUBOY（uuboyscy / 施丞優）學習數據工程與程式設計，從實作範例了解雲端數據架構、Data Pipeline 與數據治理。">
       <HomepageHeader />
       <main>
         <AboutMeSection />
@@ -231,6 +229,6 @@ export default function Home() {
         <ExperienceSection />
         <CertificationsSection />
       </main>
-    </Layout>
+    </HomepageLayout>
   );
 }
