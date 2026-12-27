@@ -1,5 +1,6 @@
 import React from 'react';
 import clsx from 'clsx';
+import Link from '@docusaurus/Link';
 import CertificationsSection from '@site/src/components/CertificationsSection';
 import HomepageLayout from '@site/src/components/HomepageLayout';
 import styles from './index.module.css';
@@ -24,10 +25,23 @@ function HomepageHeader() {
   );
 }
 
+function TutorialsSection() {
+  return (
+    <section className="container margin-vert--lg">
+      <h2>資料工程實作教學</h2>
+      <p>
+        從<Link to="/docs/Data%20Pipeline/What%20is%20ETL/">訂單報表的例子認識 ETL</Link>，
+        接著練習<Link to="/docs/GCP/BigQuery/Create_Dataset_and_Load_Data/">把 CSV 載入 BigQuery</Link>，
+        或用 <Link to="/docs/GCP/Cloud_Run/Run_Cloud_Run_Jobs/">Cloud Run Jobs 執行批次任務</Link>。
+      </p>
+      <Link to="/docs/intro/">瀏覽所有 UCode 教學 →</Link>
+    </section>
+  );
+}
+
 function AboutMeSection() {
   return (
     <section className={styles.section}>
-      <div><br /></div>
       <div className="container">
         <h2>👨‍💻 關於我</h2>
         <ul>
@@ -96,7 +110,7 @@ function GitHubStatsSection() {
             decoding="async"
           /> */}
           <img
-            src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=uuboyscy&theme=zenburn"
+            src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=uuboyscy&theme=zenburn"
             alt="GitHub Status"
             className={styles.githubImage}
             loading="lazy"
@@ -170,6 +184,7 @@ export default function Home() {
       description="在 UCode 跟著 UUBOY（uuboyscy / 施丞優）學習數據工程與程式設計，從實作範例了解雲端數據架構、Data Pipeline 與數據治理。">
       <HomepageHeader />
       <main>
+        <TutorialsSection />
         <AboutMeSection />
         <TechStackSection />
         <GitHubStatsSection />

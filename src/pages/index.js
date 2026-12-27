@@ -1,5 +1,6 @@
 import React from 'react';
 import clsx from 'clsx';
+import Link from '@docusaurus/Link';
 import CertificationsSection from '@site/src/components/CertificationsSection';
 import HomepageLayout from '@site/src/components/HomepageLayout';
 import Head from '@docusaurus/Head';
@@ -42,10 +43,23 @@ function HomepageHeader() {
   );
 }
 
+function TutorialsSection() {
+  return (
+    <section className="container margin-vert--lg">
+      <h2>Data engineering tutorials</h2>
+      <p>
+        Follow an order from a CSV file to a sales report in the <Link to="/docs/Data%20Pipeline/What%20is%20ETL/">ETL tutorial</Link>.
+        Then <Link to="/docs/GCP/BigQuery/Create_Dataset_and_Load_Data/">load a CSV into BigQuery</Link> or{' '}
+        <Link to="/docs/GCP/Cloud_Run/Run_Cloud_Run_Jobs/">run a batch job on Cloud Run</Link>.
+      </p>
+      <Link to="/docs/intro/">Browse all UCode tutorials →</Link>
+    </section>
+  );
+}
+
 function AboutMeSection() {
   return (
     <section className={styles.section}>
-      <div><br /></div>
       <div className="container">
         <h2>👨‍💻 About Me</h2>
         <ul>
@@ -114,7 +128,7 @@ function GitHubStatsSection() {
             decoding="async"
           /> */}
           <img
-            src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=uuboyscy&theme=zenburn"
+            src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=uuboyscy&theme=zenburn"
             alt="GitHub Status"
             className={styles.githubImage}
             loading="lazy"
@@ -196,6 +210,7 @@ export default function Home() {
       </gen-search-widget>
       <HomepageHeader />
       <main>
+        <TutorialsSection />
         <AboutMeSection />
         <TechStackSection />
         <GitHubStatsSection />
