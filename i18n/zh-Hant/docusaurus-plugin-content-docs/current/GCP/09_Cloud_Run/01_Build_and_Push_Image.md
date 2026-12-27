@@ -1,8 +1,9 @@
 ---
 sidebar_position: 1
+description: 從 Dockerfile 建置本機映像檔，設定 Artifact Registry 儲存庫與驗證，並推送映像檔供 Cloud Run 部署。
 ---
 
-# Build and Push a Container Image
+# 建置 Docker 映像檔並推送到 Artifact Registry
 
 Cloud Run 可以直接部署 container image。常見的做法是：先在本地建立 Docker image，推送到 Artifact Registry，再讓 Cloud Run 以該 image 建立 Service 或 Job。
 

@@ -1,8 +1,9 @@
 ---
 sidebar_position: 2
+description: 建立 BigQuery 外部資料表，直接查詢 Cloud Storage 中的 CSV 和 JSON Lines 檔案，並以 Hive 分區路徑篩選資料。
 ---
 
-# External Tables and Hive Partitioning
+# BigQuery 外部資料表與 Hive 分區
 
 External table 讓 BigQuery 直接查詢 Cloud Storage 上的檔案，不必先把原始檔案載入 BigQuery managed storage。這很適合資料管線的 Bronze 層與第一次探索資料。
 

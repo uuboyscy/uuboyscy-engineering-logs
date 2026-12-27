@@ -1,8 +1,9 @@
 ---
 sidebar_position: 0
+description: 比較 Cloud Run 服務、批次工作與函式，依照 HTTP 請求、批次處理或事件觸發等需求，選擇合適的部署方式。
 ---
 
-# Introduction to Cloud Run
+# Cloud Run 入門與部署方式比較
 
 Cloud Run 是 Google Cloud 提供的全代管容器平台，可以執行 Web service、API、批次任務與事件處理程式。你只需要準備 container image 或 source code，不需要自行管理 VM、作業系統與 Kubernetes cluster。
 

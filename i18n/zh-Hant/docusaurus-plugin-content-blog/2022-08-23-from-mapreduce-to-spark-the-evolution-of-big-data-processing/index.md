@@ -1,6 +1,7 @@
 ---
 slug: from-mapreduce-to-spark-the-evolution-of-big-data-processing
 title: "From MapReduce to Spark: The Evolution of Big Data Processing"
+description: How a Spark migration, parallel SQL execution and a job queue helped one team run 10,000 queries in three hours.
 authors: [uuboyscy]
 tags: [hadoop, spark]
 ---

@@ -1,8 +1,9 @@
 ---
 sidebar_position: 1
+description: 透過 Google Cloud 控制台或 CLI 建立 BigQuery 資料集，把 CSV 上傳到 Cloud Storage，再載入原生資料表並查詢結果。
 ---
 
-# Create a Dataset and Load Data
+# 建立 BigQuery 資料集並載入 CSV
 
 這一篇會建立一個練習用 Dataset，將 CSV 上傳到 Cloud Storage，再載入 BigQuery Native table。操作可以使用 Google Cloud Console，也可以使用 CLI。
 
