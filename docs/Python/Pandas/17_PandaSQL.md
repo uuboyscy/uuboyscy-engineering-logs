@@ -1,12 +1,15 @@
 ---
 sidebar_position: 17
+sidebar_label: "PandaSQL"
 ---
 
-# PandaSQL
+# Query Pandas DataFrames with PandaSQL
 
-# Preset
+Load CSV files into pandas DataFrames and use pandasql.sqldf() to query them with SQL from Python.
 
-## Create CSV files
+## Preset
+
+### Create CSV files
 
 staff.csv
 
@@ -45,7 +48,7 @@ ID,Level,UpdateDate
 
 ```
 
-## Install and import packages
+### Install and import packages
 
 ```bash
 pip install pandasql
@@ -53,15 +56,15 @@ pip install pandasql
 
 ![Untitled](pandasql/Untitled.png)
 
-# pandasql.sqldf
+## pandasql.sqldf
 
-## Read CSV as DataFeame
+### Read CSV as DataFeame
 
 ![Untitled](pandasql/Untitled%201.png)
 
-## Execute SQL on DataFrame
+### Execute SQL on DataFrame
 
-### Sample code
+#### Sample code
 
 ![Untitled](pandasql/Untitled%202.png)
 
@@ -75,7 +78,7 @@ pip install pandasql
 
 ![Untitled](pandasql/Untitled%207.png)
 
-### ROW_NUMBER()
+#### ROW_NUMBER()
 
 Select the highest price of each author. All fields should be kept in the result table.
 

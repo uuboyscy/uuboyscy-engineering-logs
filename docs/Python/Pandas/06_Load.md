@@ -1,10 +1,14 @@
 ---
 sidebar_position: 6
+sidebar_label: "Load"
+description: Write a pandas DataFrame to CSV with to_csv() or export JSON with to_json(). Compare the records, columns, index, split and table formats.
 ---
 
-# Load
+# Save a Pandas DataFrame as CSV or JSON
 
-# Create sample DataFrame
+Use to_csv() and to_json() to write a pandas DataFrame to a file. The JSON orientation determines how rows and columns appear in the output.
+
+## Create sample DataFrame
 
 ```python
 import pandas as pd
@@ -20,11 +24,11 @@ df = pd.DataFrame(data=data, columns=columns)
 
 ![Untitled](Load/Untitled.png)
 
-# Save as CSV
+## Save as CSV
 
 ![Untitled](Load/Untitled%201.png)
 
-# Save as JSON
+## Save as JSON
 
 - default
     

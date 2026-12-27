@@ -1,10 +1,11 @@
 ---
 sidebar_position: 3
+sidebar_label: "Series"
 ---
 
-# Series
+# Pandas Series
 
-# Series
+A pandas Series is a one-dimensional array with an index. Selecting a single column by its unique name from a DataFrame returns a Series.
 
 ![Untitled](Series/Untitled.png)
 
@@ -12,7 +13,7 @@ sidebar_position: 3
 - DataFrame 由多個 Series 組成
 - 一維結構
 
-# Example
+## Example
 
 [https://github.com/uuboyscy/course-datamining/blob/master/module_05_Pandas_introduction/00_pandas.ipynb](https://github.com/uuboyscy/course-datamining/blob/master/module_05_Pandas_introduction/00_pandas.ipynb)
 

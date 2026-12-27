@@ -1,12 +1,15 @@
 ---
 sidebar_position: 13
+sidebar_label: "Merge and Concat"
 ---
 
-# Merge and Concat
+# Pandas merge() and concat()
 
-# Preset
+Use merge() to match records by key and concat() to stack rows or align columns. The examples cover different key names and overlapping columns.
 
-## Create files
+## Preset
+
+### Create files
 
 staff.csv
 
@@ -82,15 +85,15 @@ ID,Name,DeptId,Age,Gender,Salary,UpdateDate
 
 ```
 
-# Merge
+## Merge
 
-## With the same PK name
+### With the same PK name
 
 ![Untitled](Merge%20and%20Concat/Untitled.png)
 
 ![Untitled](Merge%20and%20Concat/Untitled%201.png)
 
-## With different PK name
+### With different PK name
 
 ![Untitled](Merge%20and%20Concat/Untitled%202.png)
 
@@ -100,15 +103,15 @@ Got error if no columns specified.
 
 ![Untitled](Merge%20and%20Concat/Untitled%204.png)
 
-## If column name duplicated
+### If column name duplicated
 
 ![Untitled](Merge%20and%20Concat/Untitled%205.png)
 
 ![Untitled](Merge%20and%20Concat/Untitled%206.png)
 
-# Concat
+## Concat
 
-## Create DataFrame
+### Create DataFrame
 
 ```python
 import pandas as pd
@@ -130,6 +133,6 @@ df_1 = pd.DataFrame(
 )
 ```
 
-## Concat and reset index
+### Concat and reset index
 
 ![Untitled](Merge%20and%20Concat/Untitled%207.png)

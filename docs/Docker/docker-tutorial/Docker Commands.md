@@ -1,10 +1,13 @@
 ---
 sidebar_position: 10
+sidebar_label: "Docker Commands"
 ---
 
-# Docker Commands
+# Docker Commands for Images and Containers
 
-# Commands
+Use the Docker CLI to pull an image, start a container, inspect its status and run commands inside it.
+
+## Commands
 
 ```bash
 docker --help
@@ -77,7 +80,7 @@ Commands:
   wait        Block until one or more containers stop, then print their exit codes
 ```
 
-# Common commands
+## Common commands
 
 ### Download Docker image
 

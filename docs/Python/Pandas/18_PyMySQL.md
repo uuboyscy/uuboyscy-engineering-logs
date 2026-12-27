@@ -1,18 +1,21 @@
 ---
 sidebar_position: 18
+sidebar_label: "PyMySQL"
 ---
 
-# PyMySQL
+# Connect Python to MySQL with PyMySQL
 
-# Preset
+Open a MySQL connection in Python with PyMySQL and execute SQL statements to insert, select and update records.
 
-## Install package
+## Preset
+
+### Install package
 
 ```bash
 pip install pymysql
 ```
 
-## PyMySQL
+### PyMySQL
 
 | **變述及函數** | **用途** |
 | --- | --- |
@@ -28,34 +31,34 @@ pip install pymysql
 
 ![Untitled](PyMySQL/Untitled.png)
 
-# Sample code
+## Sample code
 
-## Connect to DB
+### Connect to DB
 
 [basic_python_course/part15_dbConnection/00_connectToDB.ipynb at master · uuboyscy/basic_python_course](https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/00_connectToDB.ipynb)
 
-## Execute SQL
+### Execute SQL
 
-### INSERT
+#### INSERT
 
 [basic_python_course/part15_dbConnection/01_executeSQL_INSERT.ipynb at master · uuboyscy/basic_python_course](https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/01_executeSQL_INSERT.ipynb)
 
-### SELECT
+#### SELECT
 
 [basic_python_course/part15_dbConnection/02_executeSQL_SELECT.ipynb at master · uuboyscy/basic_python_course](https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/02_executeSQL_SELECT.ipynb)
 
-### UPDATE
+#### UPDATE
 
 [basic_python_course/part15_dbConnection/03_executeSQL_UPDATE.ipynb at master · uuboyscy/basic_python_course](https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/03_executeSQL_UPDATE.ipynb)
 
-### DELETE
+#### DELETE
 
 [basic_python_course/part15_dbConnection/04_executeSQL_DELETE.ipynb at master · uuboyscy/basic_python_course](https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/04_executeSQL_DELETE.ipynb)
 
-### execute_many()
+#### execute_many()
 
 [basic_python_course/part15_dbConnection/05_executeSQLSimpleExample.ipynb at master · uuboyscy/basic_python_course](https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/05_executeSQLSimpleExample.ipynb)
 
-## Try … catch
+### Try … catch
 
 [basic_python_course/part15_dbConnection/06_executeSQLSimpleExampleWithTryExcept.ipynb at master · uuboyscy/basic_python_course](https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/06_executeSQLSimpleExampleWithTryExcept.ipynb)

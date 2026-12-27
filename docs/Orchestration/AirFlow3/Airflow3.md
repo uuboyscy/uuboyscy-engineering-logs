@@ -1,8 +1,14 @@
-# Airflow 3
+---
+sidebar_label: "Airflow 3"
+---
+
+# Apache Airflow 3 with Docker
+
+Start Airflow 3.0 in Docker and use Python decorators to define a DAG, pass parameters and organize tasks with TaskGroup.
 
 [https://airflow.apache.org/docs/docker-stack/index.html](https://airflow.apache.org/docs/docker-stack/index.html)
 
-# Start Airflow standalone with Docker
+## Start Airflow standalone with Docker
 
 - Create develop folder
     - Git clone from [https://github.com/uuboyscy/airflow-demo](https://github.com/uuboyscy/airflow-demo)
@@ -49,9 +55,9 @@
 
 > In Airflow 3, there is no need to create a user manually. The password is auto-generated at startup.
 
-# Quick start
+## Quick start
 
-## Decorator
+### Decorator
 
 > In Airflow 3, the import path changed. Use `from airflow.sdk import dag, task` instead of `from airflow.decorators import dag, task`.
 
@@ -91,7 +97,7 @@ d_04_example_dag_decorator()
 
 > In Airflow 3, use `@task.bash` instead of `@bash_task` for bash tasks.
 
-## Pass parameters
+### Pass parameters
 
 d_05_example_pass_parameters_decorator.py
 
@@ -183,7 +189,7 @@ def d_06_example_pass_parameters_cli():
 d_06_example_pass_parameters_cli()
 ```
 
-## Data Pipeline
+### Data Pipeline
 
 d_07_example_data_pipeline.py
 
@@ -253,9 +259,9 @@ def d_07_example_data_pipeline():
 d_07_example_data_pipeline()
 ```
 
-# Notification
+## Notification
 
-## Try import from utils
+### Try import from utils
 
 utils/testutils.py
 
@@ -307,7 +313,7 @@ def d_08_example_import_utils():
 d_08_example_import_utils()
 ```
 
-## Implement
+### Implement
 
 utils/my_notifier.py
 
@@ -335,7 +341,7 @@ class MyNotifier(BaseNotifier):
         send_message(title, self.message)
 ```
 
-## Apply
+### Apply
 
 d_09_example_notification.py
 
@@ -384,9 +390,9 @@ def d_09_example_notification():
 d_09_example_notification()
 ```
 
-# Manage tasks
+## Manage tasks
 
-## Import tasks
+### Import tasks
 
 tasks/test_tasks.py
 
@@ -447,7 +453,7 @@ def d_10_example_import_tasks():
 d_10_example_import_tasks()
 ```
 
-## TaskGroup
+### TaskGroup
 
 d_11_example_import_taskgroup.py
 

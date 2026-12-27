@@ -1,10 +1,13 @@
 ---
 sidebar_position: 5
+sidebar_label: "Convert Text to DataFrame"
 ---
 
-# Convert Text to DataFrame
+# Convert Text Files to a Pandas DataFrame
 
-# What to do
+Read a collection of text files, extract fields into columns and save the resulting pandas DataFrame for later analysis.
+
+## What to do
 
 - From text
     
@@ -15,7 +18,7 @@ sidebar_position: 5
     ![Untitled](Convert%20Text%20to%20DataFrame/Untitled%201.png)
     
 
-# Download text files
+## Download text files
 
 Copy following commands and paste on terminal in devcontainer
 
@@ -26,24 +29,24 @@ cp -r /tmp/course-datamining-master/module_06_Pandas_basis/res_gossiping ./
 rm -rf /tmp/course-datamining*
 ```
 
-# Create DataFrame
+## Create DataFrame
 
-## Read text files
+### Read text files
 
 ![Untitled](Convert%20Text%20to%20DataFrame/Untitled%202.png)
 
-## Prepare columns
+### Prepare columns
 
 ![Untitled](Convert%20Text%20to%20DataFrame/Untitled%203.png)
 
-## Extract data we need
+### Extract data we need
 
 ![Untitled](Convert%20Text%20to%20DataFrame/Untitled%204.png)
 
-## Create DataFrame
+### Create DataFrame
 
 ![Untitled](Convert%20Text%20to%20DataFrame/Untitled%205.png)
 
-# Save and load DataFrame
+## Save and load DataFrame
 
 ![Untitled](Convert%20Text%20to%20DataFrame/Untitled%206.png)

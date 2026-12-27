@@ -1,8 +1,11 @@
 ---
 sidebar_position: 8
+sidebar_label: "Register DockerHub account"
 ---
 
-# Register DockerHub account
+# Create a Docker Hub Account
+
+Create a Docker Hub account to publish container images under your own namespace and share them with other developers.
 
 [https://hub.docker.com](https://hub.docker.com/)
 

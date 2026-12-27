@@ -1,5 +1,3 @@
-# GitHub Runner Housekeeping
-
 # Housekeeping for GitHub Self-Hosted Runner
 
 To maintain your GitHub Actions self-hosted runner and ensure sufficient disk space, follow these steps:

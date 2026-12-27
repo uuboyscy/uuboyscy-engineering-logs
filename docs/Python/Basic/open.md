@@ -1,9 +1,11 @@
 ---
 sidebar_position: 1
-title: open
+title: Opening Files in Python with open()
+sidebar_label: open
+description: Choose a file mode and encoding for Python’s open() function, then read text from a file or write to it.
 ---
 
-# Usage
+## Usage
 
 Open file and return a stream.  Raise OSError upon failure.
 
@@ -23,7 +25,7 @@ Meaning of mode character
 '+'       open a disk file for updating (reading and writing)
 ```
 
-# Example
+## Example
 
 ```python
 # Open a text file and read the contents

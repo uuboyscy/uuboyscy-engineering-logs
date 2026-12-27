@@ -1,10 +1,13 @@
 ---
 sidebar_position: 12
+sidebar_label: "Typing"
 ---
 
-# Typing
+# Specify Column Types When Reading Data with Pandas
 
-# Create sample CSV
+Specify column types when importing a CSV to preserve leading zeros in IDs. Convert date strings with pandas.to_datetime().
+
+## Create sample CSV
 
 dtype_sample.csv
 
@@ -17,13 +20,13 @@ Mark Evans,5,30,Sales,004,2023-01-13T09:00,2023-01-13T09:00+08:00,FALSE,V,1
 
 ```
 
-# Deal with CSV file
+## Deal with CSV file
 
-## Try to read CSV
+### Try to read CSV
 
 ![Untitled](Typing/Untitled.png)
 
-## Define dtype
+### Define dtype
 
 ![Untitled](Typing/Untitled%201.png)
 
@@ -33,17 +36,17 @@ Mark Evans,5,30,Sales,004,2023-01-13T09:00,2023-01-13T09:00+08:00,FALSE,V,1
 
 ![Untitled](Typing/Untitled%204.png)
 
-## np.where()
+### np.where()
 
 ![Untitled](Typing/Untitled%205.png)
 
 ![Untitled](Typing/Untitled%206.png)
 
-## pd.to_datetime()
+### pd.to_datetime()
 
 ![Untitled](Typing/Untitled%207.png)
 
-### Datetime format
+#### Datetime format
 
 ```
 2023-04-05T14:30
@@ -52,7 +55,7 @@ Mark Evans,5,30,Sales,004,2023-01-13T09:00,2023-01-13T09:00+08:00,FALSE,V,1
 2023/04/05 14:30:00
 ```
 
-# Try reading Excel
+## Try reading Excel
 
 - Create an Excel file with datetime columns
 - Read with pandas dtype
