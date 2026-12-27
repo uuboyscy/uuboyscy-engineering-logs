@@ -6,6 +6,7 @@
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
     "build": "docusaurus build",
+    "check:seo": "node scripts/check-seo.mjs",
     "swizzle": "docusaurus swizzle",
     "deploy": "GIT_USER_NAME=uuboyscy USE_SSH=true docusaurus deploy",
     "clear": "docusaurus clear",
@@ -26,6 +27,8 @@
   "devDependencies": {
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/types": "3.10.2",
+    "@docusaurus/utils": "3.10.2",
+    "cheerio": "1.0.0-rc.12",
     "gh-pages": "^6.3.0"
   },
   "browserslist": {
