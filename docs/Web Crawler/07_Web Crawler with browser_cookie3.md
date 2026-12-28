@@ -76,5 +76,5 @@ if __name__ == "__main__":
 
 ## 💡 Notes
 
-- If you are 18 or older, open PTT Gossiping in Chrome and confirm your age when prompted. PTT saves your choice in the `over18=1` cookie.
+- If you’ve never visited PTT Gossiping before, make sure to open the page once in Chrome and click "我同意，我已年滿十八歲" to set the `over18=1` cookie.
 - You can extend this crawler to scrape post content, authors, dates, or write the data into a CSV/DB.
