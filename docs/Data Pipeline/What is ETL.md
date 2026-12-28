@@ -19,10 +19,10 @@ Suppose a shop defines daily sales as the total value of paid orders for that da
 | A03 | 2026-05-01 | Paid | 150 |
 
 1. **Extract** the three rows from the CSV. Other sources include databases, application logs, APIs and spreadsheets.
-2. **Transform** the records by keeping paid orders and grouping by date. The two paid orders add up to **NT$450**. Summing all three would overstate sales by NT$200.
+2. **Transform** the data by adding up only paid orders for each day. For May 1, NT$300 + NT$150 = **NT$450**.
 3. **Load** one row into a reporting table such as `daily_sales`. The row contains the date `2026-05-01` and the total `450`.
 
-If you rerun the pipeline, replace the result for that date or update it by key. Appending a second row for the same date could double the total in a dashboard.
+On reruns, update the existing row for that date to avoid counting sales twice.
 
 ## How does ETL differ from ELT?
 
