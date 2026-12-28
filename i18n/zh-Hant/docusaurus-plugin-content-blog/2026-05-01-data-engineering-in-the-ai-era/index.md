@@ -1,6 +1,7 @@
 ---
 slug: data-engineering-in-the-ai-era
 title: "別再用工程師的思維工作，開始像架構師一樣思考"
+description: AI 能生成 SQL，誰來定義活躍使用者？從資料管線、語意層到查詢成本，談資料工程師如何判斷 AI 產出的結果能否用於業務決策。
 authors: [uuboyscy]
 tags: [data-engineering, ai]
 ---

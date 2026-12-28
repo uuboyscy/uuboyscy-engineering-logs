@@ -1,4 +1,8 @@
-# Render HTML Templates with Jinja2
+---
+description: Use render_template() to pass data from a Flask route to an HTML template. Keep the page layout separate from request handling.
+---
+
+# Render Jinja2 Templates in Flask
 
 Returning long HTML strings from route functions works for small tests, but it quickly becomes hard to read and maintain. Flask uses Jinja2 templates so the Python route can focus on request handling while the HTML stays in separate files.
 

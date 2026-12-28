@@ -1,23 +1,24 @@
 ---
-title: Documentation
+title: Data Engineering Tutorials and Programming Guides
 sidebar_label: Welcome to UCode
-description: Explore UCode’s step-by-step tutorials, best practices, and practical code examples for data engineering, cloud architecture, and software development.
+description: Learn ETL with a sales report, load CSV files into BigQuery and run batch jobs on Cloud Run. Find hands-on Git and Docker tutorials for your first project.
 ---
 
-# Welcome to UCode
+# Data engineering tutorials and programming guides
 
-UCode’s guides and tutorials cover data engineering and related tools. Whether you’re just getting started or already work with data, you can follow the steps and try the code examples in your own projects.
+UCode is a collection of practical guides by [UUBOY (Allen Shi)](/). Pick a task below or use the sidebar to browse all topics.
 
-## What You Will Find
+## Build a data pipeline
 
-- **Detailed Tutorials**: Step-by-step guides to help you understand and implement various data engineering concepts and techniques.
-- **Best Practices**: Learn the best practices in the industry to ensure your projects are efficient, scalable, and maintainable.
-- **Code Examples**: Practical code examples to illustrate key concepts and provide a hands-on learning experience.
+1. **Define the metric.** [What is ETL?](./Data%20Pipeline/What%20is%20ETL.md) follows three orders from a CSV file to a daily sales figure. See how a cancelled order changes the calculation.
+2. **Choose where to store the data.** [Load a CSV into BigQuery](./GCP/05_BigQuery/01_Create_Dataset_and_Load_Data.md) or [query files in Cloud Storage with an external table](./GCP/05_BigQuery/02_External_Table_and_Hive_Partition.md).
+3. **Run the work.** [Compare Cloud Run services and jobs](./GCP/09_Cloud_Run/03_Run_Cloud_Run_Jobs.md) to decide how to run a batch process that exits when it finishes.
 
-## Getting Started
+## Set up a development environment
 
-Start with [Git setup and version control](./Git/Git%20Commands/01_Version_Control_and_Git_Setup.md) or explore the [Docker tutorial](./Docker/docker-tutorial/intro.md). Use the sidebar to browse more topics.
+- [Install Git and create a repository](./Git/Git%20Commands/01_Version_Control_and_Git_Setup.md) to track changes to your scripts.
+- [Start the Docker tutorial](./Docker/docker-tutorial/intro.md) to package your application and its dependencies.
 
-Happy learning!
+## Explore a design decision
 
-UUBOYSCY Team
+[How does AI change the work of a data engineer?](/blog/data-engineering-in-the-ai-era/) Read why a model needs a definition of “active user” before it can write a useful SQL query.

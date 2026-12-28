@@ -1,14 +1,18 @@
 ---
 sidebar_position: 7
+sidebar_label: "Read"
+description: Use pandas.read_csv() and pandas.read_json() to read files into a DataFrame for analysis in Python.
 ---
 
-# Read
+# Read CSV and JSON Files with Pandas
 
-# Read CSV
+Use pandas.read_csv() for delimited text and pandas.read_json() for JSON data. Both functions can load records into a DataFrame.
+
+## Read CSV
 
 ![Untitled](Read/Untitled.png)
 
-# Read JSON
+## Read JSON
 
 ![Untitled](Read/Untitled%201.png)
 

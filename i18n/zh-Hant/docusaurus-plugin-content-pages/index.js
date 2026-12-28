@@ -96,7 +96,7 @@ function GitHubStatsSection() {
             decoding="async"
           /> */}
           <img
-            src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=uuboyscy&theme=zenburn"
+            src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=uuboyscy&theme=zenburn"
             alt="GitHub Status"
             className={styles.githubImage}
             loading="lazy"

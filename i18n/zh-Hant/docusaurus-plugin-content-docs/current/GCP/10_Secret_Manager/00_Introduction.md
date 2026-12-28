@@ -1,8 +1,9 @@
 ---
 sidebar_position: 0
+description: 了解 Secret Manager 如何管理應用程式使用的機密資料、版本和存取權限，以及機密與版本的關係。
 ---
 
-# Introduction to Secret Manager
+# Google Cloud Secret Manager 入門
 
 Secret Manager 是 Google Cloud 用來儲存與管理敏感資訊的服務，例如 API key、資料庫密碼、憑證與 OAuth token。
 

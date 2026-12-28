@@ -1,6 +1,10 @@
-# Pyenv
+---
+description: Create, activate and switch Python virtual environments with pyenv-virtualenv to keep project dependencies separate.
+---
 
-## Working with Virtual Environments**
+# Isolate Projects with pyenv-virtualenv
+
+## Working with Virtual Environments
 
 ### **Why Use Virtual Environments?**
 

@@ -1,8 +1,11 @@
 ---
 sidebar_position: 14
+sidebar_label: "Melt"
 ---
 
-# Melt
+# Reshape a DataFrame with Pandas melt()
+
+Use melt() to turn a wide table into a long one. Keep identifier columns in id_vars and move the remaining column names and values into rows.
 
 ## Create sample DataFrame
 

@@ -1,8 +1,11 @@
 ---
 sidebar_position: 0
+sidebar_label: "Pandas overview"
 ---
 
-# Table of contents
+# Pandas Tutorial for Data Analysis
+
+Start with Series and DataFrames, then practice reading files, handling missing values, joining tables and querying MySQL with pandas.
 
 ## Resource
 [https://drive.google.com/drive/folders/1i0KO0m400oQny932HpyJ9ys8zBiPmdd-?usp=sharing](https://drive.google.com/drive/folders/1i0KO0m400oQny932HpyJ9ys8zBiPmdd-?usp=sharing)

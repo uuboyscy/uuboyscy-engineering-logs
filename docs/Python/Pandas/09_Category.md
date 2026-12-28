@@ -1,14 +1,17 @@
 ---
 sidebar_position: 9
+sidebar_label: "Category"
 ---
 
-# Category
+# Group and Sort Data with Pandas
 
-# Load DataFrame
+Use groupby() to count rows or sum values for each group, then sort the results with sort_values(). Compare the operations with SQL GROUP BY.
+
+## Load DataFrame
 
 ![Untitled](Category/Untitled.png)
 
-# groupby()
+## groupby()
 
 `SELECT portno, COUNT(1) FROM table GROUP BY portno`
 
@@ -32,6 +35,6 @@ sidebar_position: 9
 
 ![Untitled](Category/Untitled%208.png)
 
-# sort_values()
+## sort_values()
 
 ![Untitled](Category/Untitled%209.png)

@@ -1,16 +1,18 @@
 ---
 sidebar_position: 3
-title: json
+title: Reading and Writing JSON in Python
+sidebar_label: json
+description: Compare json.load() and json.loads() for reading JSON from files or strings, and use dump() or dumps() to serialize Python objects.
 ---
 
-# Usage
+## Usage
 
 - **`json.load()`**: Reads JSON data from a file object and converts it into a Python object.
 - **`json.loads()`**: Parses a JSON string, converting it into a Python object.
 - **`json.dump()`**: Takes a Python object and converts it to a JSON string, writing it to a file.
 - **`json.dumps()`**: Takes a Python object and converts it to a JSON formatted string.
 
-# Example
+## Example
 
 **json.load()**
 

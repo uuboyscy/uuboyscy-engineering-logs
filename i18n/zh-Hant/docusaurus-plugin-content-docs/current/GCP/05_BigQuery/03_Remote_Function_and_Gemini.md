@@ -1,8 +1,9 @@
 ---
 sidebar_position: 3
+description: 從 BigQuery SQL 呼叫 Cloud Run 函式，並透過遠端模型使用 Gemini 處理文字，了解兩種做法各自需要的連線與權限。
 ---
 
-# BigQuery Remote Function and Gemini
+# 在 BigQuery 使用 Remote Function 與 Gemini
 
 BigQuery 不只可以執行 SQL，也可以透過 Connection 呼叫外部服務：
 

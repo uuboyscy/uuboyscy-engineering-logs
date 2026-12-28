@@ -1,5 +1,3 @@
-# Runner setup
-
 # Set Up a GitHub Self-Hosted Runner on Ubuntu
 
 Follow these steps to configure a self-hosted runner for GitHub Actions on your Ubuntu system.

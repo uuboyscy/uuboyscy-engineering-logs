@@ -1,6 +1,7 @@
 ---
 slug: modern-data-engineering-milestones-key-technologies-that-shaped-the-industry
 title: "Modern Data Engineering Milestones: Key Technologies That Shaped the Industry"
+description: How dbt connects SQL models, tests, documentation and data lineage so engineers and analysts can work on the same pipeline.
 authors: [uuboyscy]
 tags: [dbt, gcp, aws, airflow, prefect]
 ---

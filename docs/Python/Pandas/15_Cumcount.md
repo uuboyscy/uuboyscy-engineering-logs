@@ -1,8 +1,11 @@
 ---
 sidebar_position: 15
+sidebar_label: "groupby.cumcount (partition by row)"
 ---
 
-# groupby.cumcount (partition by row)
+# Number Rows Within Groups with Pandas cumcount()
+
+GroupBy.cumcount() numbers rows from zero within each group in their current order. Sort the rows first to assign numbers by sales amount.
 
 ```python
 data = {
