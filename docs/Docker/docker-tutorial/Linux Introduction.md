@@ -11,11 +11,11 @@ Learn how Linux distributions relate to the kernel and how the file system organ
 
 ### History
 
-[History of Linux (in Chinese)](https://zh.wikipedia.org/zh-tw/Linux%E5%8E%86%E5%8F%B2)
+[History of Linux](https://zh.wikipedia.org/zh-tw/Linux%E5%8E%86%E5%8F%B2)
 
 ### Distribution
 
-[List of Linux distributions (in Chinese)](https://zh.wikipedia.org/zh-tw/Linux%E5%8F%91%E8%A1%8C%E7%89%88%E5%88%97%E8%A1%A8)
+[List of Linux distributions](https://zh.wikipedia.org/zh-tw/Linux%E5%8F%91%E8%A1%8C%E7%89%88%E5%88%97%E8%A1%A8)
 
 ## Linux File System
 
