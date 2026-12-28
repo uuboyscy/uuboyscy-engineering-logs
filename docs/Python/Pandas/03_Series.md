@@ -5,26 +5,25 @@ sidebar_label: "Series"
 
 # Pandas Series
 
-A pandas Series is a one-dimensional array with an index. Selecting a single column by its unique name from a DataFrame returns a Series.
+A pandas Series is a one-dimensional array with an index.
 
-![Untitled](Series/Untitled.png)
+![Series values and index](Series/Untitled.png)
 
-- Pandas 中的一種資料結構
-- DataFrame 由多個 Series 組成
-- 一維結構
+- A DataFrame combines multiple Series as columns.
+- Selecting a single column by its unique name returns a Series.
 
 ## Example
 
-[https://github.com/uuboyscy/course-datamining/blob/master/module_05_Pandas_introduction/00_pandas.ipynb](https://github.com/uuboyscy/course-datamining/blob/master/module_05_Pandas_introduction/00_pandas.ipynb)
+[Pandas example notebook](https://github.com/uuboyscy/course-datamining/blob/master/module_05_Pandas_introduction/00_pandas.ipynb)
 
-![Untitled](Series/Untitled%201.png)
+![Series example 1](Series/Untitled%201.png)
 
-![Untitled](Series/Untitled%202.png)
+![Series example 2](Series/Untitled%202.png)
 
 ## Create Series
 
-![Untitled](Series/Untitled%203.png)
+![Create Series](Series/Untitled%203.png)
 
 ## Series → DataFrame
 
-![Untitled](Series/Untitled%204.png)
+![Series to DataFrame](Series/Untitled%204.png)
