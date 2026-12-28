@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkuuboyscy_engineering_logs)?globalThis.webpackChunkuuboyscy_engineering_logs:globalThis.webpackChunkuuboyscy_engineering_logs=[]).push([[3192],{13192(e,s,i){i.d(s,{createArchitectureServices:()=>r.S});var r=i(84549);i(80184)}}]);
