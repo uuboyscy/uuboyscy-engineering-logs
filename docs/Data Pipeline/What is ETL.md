@@ -26,9 +26,10 @@ On reruns, update the existing row for that date to avoid counting sales twice.
 
 ## How does ETL differ from ELT?
 
-The difference is when the sales total is calculated. With **ETL**, the pipeline prepares the daily total before loading it into the warehouse. With **ELT**, it loads the three raw orders first, then uses SQL or dbt in the warehouse to calculate the total. Both approaches can produce the same NT$450 report.
-
-The source can also be structured (database rows), semi-structured (JSON events) or unstructured (free-text order notes). Check for duplicate order IDs, missing amounts and inconsistent date formats before calculating sales.
+| Method | Data flow | What gets loaded? |
+| --- | --- | --- |
+| ETL | Extract → **Transform** → Load | The NT$450 total |
+| ELT | Extract → Load → **Transform** | All three orders |
 
 ## Where does ETL fit in a data pipeline?
 
