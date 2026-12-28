@@ -17,19 +17,19 @@ pip install pymysql
 
 ### PyMySQL
 
-| **變述及函數** | **用途** |
+| Python | Purpose |
 | --- | --- |
-| conn = pymysql.connect(…) | 與資料庫建立連線，conn為資料庫連線物件 |
-| cursor = conn.cursor() | 建立資料庫游標物件cursor |
-| cursor.execute(s) | 執行SQL指令s |
-| cursor.executemany(s, [(…), (…), …]) | 批量執行SQL指令 |
-| cursor.fetchone() | 獲取下一筆查詢結果 |
-| cursor.fetchmany(n) | 獲取n筆查詢結果 |
-| cursor.fetchall() | 獲取所有查詢結果 |
-| cursor.close() | 關閉游標 |
-| conn.close() | 關閉連線 |
+| `conn = pymysql.connect(…)` | Open a MySQL connection. |
+| `cursor = conn.cursor()` | Create a cursor for this connection. |
+| `cursor.execute(s)` | Run SQL statement `s`. |
+| `cursor.executemany(s, params)` | Run `s` for each set of parameters. |
+| `cursor.fetchone()` | Fetch the next row. |
+| `cursor.fetchmany(n)` | Fetch up to `n` more rows. |
+| `cursor.fetchall()` | Fetch all remaining rows. |
+| `cursor.close()` | Close the cursor. |
+| `conn.close()` | Close the connection. |
 
-![Untitled](PyMySQL/Untitled.png)
+![PyMySQL example](PyMySQL/Untitled.png)
 
 ## Sample code
 

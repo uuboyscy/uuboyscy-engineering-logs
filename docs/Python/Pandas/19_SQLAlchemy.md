@@ -9,27 +9,24 @@ The SQLAlchemy ORM maps Python classes to database tables so you can work with r
 
 ## Introduction
 
-- ORM 為 Object Relational Mapper 的縮寫
-- 透過 Python 物件建立與 Table 之間的映射關係
-- 使用 Python 語法操作資料庫，而非 SQL 語法
-- SQLAlchemy 為一種 ORM 框架的工具
-- 官方文件
-    
-    [https://www.sqlalchemy.org/](https://www.sqlalchemy.org/)
-    
+- ORM stands for Object Relational Mapper.
+- A class represents a table. Each instance represents a row.
+- You can query and update rows in Python. SQLAlchemy generates the SQL.
+
+[Official SQLAlchemy website](https://www.sqlalchemy.org/)
 
 ## Sample code
 
-[https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/07_sqlalchemyBasic.ipynb](https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/07_sqlalchemyBasic.ipynb)
+[SQLAlchemy example notebook](https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/07_sqlalchemyBasic.ipynb)
 
-![Untitled](SQLAlchemy/Untitled.png)
+![SQLAlchemy example 1](SQLAlchemy/Untitled.png)
 
-![Untitled](SQLAlchemy/Untitled%201.png)
+![SQLAlchemy example 2](SQLAlchemy/Untitled%201.png)
 
-![Untitled](SQLAlchemy/Untitled%202.png)
+![SQLAlchemy example 3](SQLAlchemy/Untitled%202.png)
 
-![Untitled](SQLAlchemy/Untitled%203.png)
+![SQLAlchemy example 4](SQLAlchemy/Untitled%203.png)
 
-![Untitled](SQLAlchemy/Untitled%204.png)
+![SQLAlchemy example 5](SQLAlchemy/Untitled%204.png)
 
-![Untitled](SQLAlchemy/Untitled%205.png)
+![SQLAlchemy example 6](SQLAlchemy/Untitled%205.png)

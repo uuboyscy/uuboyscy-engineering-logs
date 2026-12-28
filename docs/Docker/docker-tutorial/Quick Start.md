@@ -29,7 +29,7 @@ docker images
 
 ![Untitled](Quick%20Start/Untitled%201.png)
 
-第一次安裝 Docker 只會看到最上方  REPOSITORY    TAG    IMAGE ID    CREATED    SIZE  這排
+If you have no local images, `docker images` shows only the column headers.
 
 ## Quick start
 
@@ -51,7 +51,7 @@ docker images
     docker pull python:3.12-slim-bullseye
     ```
     
-- 查看 Docker image
+- List local images
     
     ```bash
     docker images

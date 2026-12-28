@@ -18,11 +18,11 @@ Start with Series and DataFrames, then practice reading files, handling missing 
 
 ### DataFrame
 
-[DataFrame](02_DataFrame.md)
+[DataFrame](/Python/Pandas/02_DataFrame.md)
 
 ### Series
 
-[Series](03_Series.md)
+[Series](/Python/Pandas/03_Series.md)
 
 ### Copy DataFrame
 
@@ -92,11 +92,11 @@ Start with Series and DataFrames, then practice reading files, handling missing 
 
 ### PyMySQL
 
-[PyMySQL](18_PyMySQL.md)
+[PyMySQL](/Python/Pandas/18_PyMySQL.md)
 
 ### SQLAlchemy
 
-[SQLAlchemy](19_SQLAlchemy.md)
+[SQLAlchemy](/Python/Pandas/19_SQLAlchemy.md)
 
 ## SQL in Pandas
 
