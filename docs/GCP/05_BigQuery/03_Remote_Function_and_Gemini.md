@@ -183,7 +183,7 @@ FROM ML.GENERATE_TEXT(
     SELECT
       feedback_id,
       CONCAT(
-        '請將以下客戶回饋整理成一句繁體中文摘要：',
+        'Summarize the following customer feedback in one sentence in Traditional Chinese.\n',
         feedback_text
       ) AS prompt
     FROM `PROJECT_ID.tkr101.feedback`
@@ -214,9 +214,9 @@ FROM ML.GENERATE_TEXT(
     SELECT
       feedback_id,
       CONCAT(
-        '請分析以下回饋。只回傳純 JSON，不要 Markdown code fence。',
-        '格式必須是 {"summary":"...","sentiment":"positive|neutral|negative"}。',
-        '\n回饋：',
+        'Analyze the feedback. Return only JSON without Markdown code fences. ',
+        'Use the format {"summary":"...","sentiment":"positive|neutral|negative"}.',
+        '\nFeedback\n',
         feedback_text
       ) AS prompt
     FROM `PROJECT_ID.tkr101.feedback`

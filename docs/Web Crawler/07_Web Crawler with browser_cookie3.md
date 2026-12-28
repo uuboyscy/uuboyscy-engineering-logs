@@ -2,7 +2,7 @@
 
 ## Web Crawler with `browser_cookie3`: PTT Gossiping Example
 
-This guide demonstrates how to use [`browser_cookie3`](https://pypi.org/project/browser-cookie3/) to retrieve cookies from your browser and use them in a web crawler to access the [PTT Gossiping board](https://www.ptt.cc/bbs/Gossiping/index.html), which requires a `over18=1` cookie to bypass the age restriction prompt.
+This guide demonstrates how to use [`browser_cookie3`](https://pypi.org/project/browser-cookie3/) to retrieve cookies from your browser and use them in a web crawler to access the [PTT Gossiping board](https://www.ptt.cc/bbs/Gossiping/index.html), which uses the `over18=1` cookie to remember your age confirmation.
 
 ---
 
@@ -76,5 +76,5 @@ if __name__ == "__main__":
 
 ## 💡 Notes
 
-- If you’ve never visited PTT Gossiping before, make sure to open the page once in Chrome and click "我同意，我已年滿十八歲" to set the `over18=1` cookie.
+- If you are 18 or older, open PTT Gossiping in Chrome and confirm your age when prompted. PTT saves your choice in the `over18=1` cookie.
 - You can extend this crawler to scrape post content, authors, dates, or write the data into a CSV/DB.
