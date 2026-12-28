@@ -1,10 +1,11 @@
 ---
 sidebar_position: 7
+sidebar_label: "Edit Text File (vim)"
 ---
 
-# Edit Text File (vim)
+# Editing Files with Vim
 
-# Edit Text File (vim)
+Use Vim to insert and select text, copy and paste lines, undo changes and save a file from the terminal.
 
 ## Insert Text
 - `i`: Insert text before the selected text

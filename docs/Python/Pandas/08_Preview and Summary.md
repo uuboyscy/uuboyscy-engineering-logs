@@ -1,56 +1,59 @@
 ---
 sidebar_position: 8
+sidebar_label: "Preview and Summary"
 ---
 
-# Preview and Summary
+# Inspect and Summarize a Pandas DataFrame
 
-# Load DataFrame
+Preview rows with head() and tail(), inspect column types and use value_counts() and describe() to summarize a pandas DataFrame.
+
+## Load DataFrame
 
 ![Untitled](Preview%20and%20Summary/Untitled.png)
 
-# Functions
+## Functions
 
-## head()
+### head()
 
 ![Untitled](Preview%20and%20Summary/Untitled%201.png)
 
-## tail()
+### tail()
 
 ![Untitled](Preview%20and%20Summary/Untitled%202.png)
 
-## slice
+### slice
 
 ![Untitled](Preview%20and%20Summary/Untitled%203.png)
 
-## loc[:, :]
+### loc[:, :]
 
 ![Untitled](Preview%20and%20Summary/Untitled%204.png)
 
-## iloc[:, :]
+### iloc[:, :]
 
 ![Untitled](Preview%20and%20Summary/Untitled%205.png)
 
 ![Untitled](Preview%20and%20Summary/Untitled%206.png)
 
-## columns
+### columns
 
 ![Untitled](Preview%20and%20Summary/Untitled%207.png)
 
-## dtypes
+### dtypes
 
 ![Untitled](Preview%20and%20Summary/Untitled%208.png)
 
-## unique()
+### unique()
 
 ![Untitled](Preview%20and%20Summary/Untitled%209.png)
 
-## mean()
+### mean()
 
 ![Untitled](Preview%20and%20Summary/Untitled%2010.png)
 
 ![Untitled](Preview%20and%20Summary/Untitled%2011.png)
 
-## value_counts()
+### value_counts()
 
 ![Untitled](Preview%20and%20Summary/Untitled%2012.png)
 
@@ -58,11 +61,11 @@ Try value_counts() directly on the whole DataFrame
 
 ![Untitled](Preview%20and%20Summary/Untitled%2013.png)
 
-## describe()
+### describe()
 
 ![Untitled](Preview%20and%20Summary/Untitled%2014.png)
 
-## Filter
+### Filter
 
 ![Untitled](Preview%20and%20Summary/Untitled%2015.png)
 

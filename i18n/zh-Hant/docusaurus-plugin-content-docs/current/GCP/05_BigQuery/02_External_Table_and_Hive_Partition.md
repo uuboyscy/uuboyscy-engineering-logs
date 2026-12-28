@@ -1,8 +1,9 @@
 ---
 sidebar_position: 2
+description: 建立 BigQuery 外部資料表，直接查詢 Cloud Storage 中的 CSV 和 JSON Lines 檔案，並使用 Hive Partitioning 依路徑篩選資料。
 ---
 
-# External Tables and Hive Partitioning
+# BigQuery 外部資料表與 Hive Partitioning
 
 External table 讓 BigQuery 直接查詢 Cloud Storage 上的檔案，不必先把原始檔案載入 BigQuery managed storage。這很適合資料管線的 Bronze 層與第一次探索資料。
 
@@ -114,7 +115,7 @@ gs://BUCKET_NAME/daily/dt=2026-06-28/sell.csv
 gs://BUCKET_NAME/daily/dt=2026-06-29/sell.csv
 ```
 
-`dt=...` 是 Hive partitioning 常見的路徑格式。路徑必須一致，否則 BigQuery 無法正確辨識 partition key。
+`dt=...` 是 Hive Partitioning 常見的路徑格式。路徑必須一致，否則 BigQuery 無法正確辨識 partition key。
 
 ## Step 5: Create a Hive-Partitioned External Table
 

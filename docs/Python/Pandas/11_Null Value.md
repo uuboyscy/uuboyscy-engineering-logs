@@ -1,10 +1,13 @@
 ---
 sidebar_position: 11
+sidebar_label: "Null Value"
 ---
 
-# Null Value
+# Handling Missing Values in Pandas
 
-# Create sample DataFrame
+See how missing salaries affect averages and why filling every missing value with zero can distort a report.
+
+## Create sample DataFrame
 
 - Create sample CSV file
 
@@ -103,7 +106,7 @@ sidebar_position: 11
     # nan  nan  <NA>  None
     ```
 
-# Calculate on NaN
+## Calculate on NaN
 
 ```python
 import numpy as np
@@ -132,7 +135,7 @@ False
 3
 ```
 
-# Why using NaN
+## Why using NaN
 
 Using `NaN` instead of a placeholder like `0` or `"unknown"` keeps calculations accurate and signals that the data is genuinely missing.
 
@@ -206,7 +209,7 @@ print(df)
 2          NaN   5000.0                 NaN
 ```
 
-# Deal with NaN
+## Deal with NaN
 
 - Create sample DataFrame first
 

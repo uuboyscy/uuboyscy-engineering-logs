@@ -1,14 +1,17 @@
 ---
 sidebar_position: 13
+sidebar_label: "Docker compose"
 ---
 
-# Docker compose
+# Running Multiple Containers with Docker Compose
 
-# What is docker compose
+Docker Compose defines services in a YAML file so you can start, stop and manage the containers for an application together.
 
-[https://docs.docker.com/compose/#:~:text=Docker Compose is a tool,efficient development and deployment experience](https://docs.docker.com/compose/#:~:text=Docker%20Compose%20is%20a%20tool,efficient%20development%20and%20deployment%20experience).
+## What is docker compose
 
-# Syntax
+[Docker Compose documentation](https://docs.docker.com/compose/)
+
+## Syntax
 
 ```yaml
 services:
@@ -22,11 +25,11 @@ services:
 ```
 Note. This cannot be executed directly.
 
-# Manage multiple containers
+## Manage multiple containers
 
 [https://docs.docker.com/compose/gettingstarted/](https://docs.docker.com/compose/gettingstarted/)
 
-# Quick start
+## Quick start
 
 docker-compose.yaml
 

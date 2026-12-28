@@ -1,64 +1,53 @@
-# What is ETL?
-
-## E - Extract
-
-Extract raw data from various sources. Data sources may include Logs, Databases, APIs, Crawlers, Local Files, Google Sheets, etc.
-
-- **Structured Data**
-    - RDB, tabular data
-- **Semi-Structured Data**
-    - JSON, XML, YAML
-- **Unstructured Data**
-    - Text files, Excel sheets
-
-## T - Transform
-
-Any processing performed on the data is considered a transformation.
-
-- Examples: Filling nulls, dropping nulls, normalization, aggregation, etc.
-
-## L - Load
-
-Store the processed data into the target destination, similar to the sources mentioned in Extract.
-
+---
+title: What is ETL? Extract, Transform and Load with a Sales Example
+sidebar_label: What is ETL?
+description: Follow three orders from a CSV file to a daily sales table. Learn how ETL extracts records, excludes cancelled orders, calculates totals and loads the result.
 ---
 
-# Data Pipeline
+# What is ETL?
 
-- **Extract**
-    - **Data Sources:** Logs, Databases, APIs, Local Files, Google Sheets, etc.
-- **Transform**
-    - **Data Cleaning:** Clean the collected data by removing incomplete or incorrect data.
-    - **Data Transformation:** Convert cleaned data into a format suitable for analysis, often stored in relational databases.
-- **Load**
-    - **Data Storage:** Store the transformed data in a location (e.g., a database) accessible to analysts for further analysis.
-- **Application**
-    - **BI Reports:** Analyze the stored data to produce BI reports or visualizations.
-    - **Decision Making:** Use insights from the reports to support decision-making processes.
+**ETL stands for Extract, Transform and Load.** A pipeline reads records from a source, applies rules such as filtering or aggregation, then writes the result to a destination such as a data warehouse.
+
+## How do three orders become one sales figure?
+
+Suppose a shop defines daily sales as the total value of paid orders for that day. Each row in its CSV represents one order and all amounts are in New Taiwan dollars.
+
+| Order | Date | Status | Amount (NT$) |
+| --- | --- | --- | ---: |
+| A01 | 2026-05-01 | Paid | 300 |
+| A02 | 2026-05-01 | Cancelled | 200 |
+| A03 | 2026-05-01 | Paid | 150 |
+
+1. **Extract** the three rows from the CSV. Other sources include databases, application logs, APIs and spreadsheets.
+2. **Transform** the data by adding up only paid orders for each day. For May 1, NT$300 + NT$150 = **NT$450**.
+3. **Load** one row into a reporting table such as `daily_sales`. The row contains the date `2026-05-01` and the total `450`.
+
+On reruns, update the existing row for that date to avoid counting sales twice.
+
+## How does ETL differ from ELT?
+
+| Method | Data flow | What gets loaded? |
+| --- | --- | --- |
+| ETL | Extract → **Transform** → Load | The NT$450 total |
+| ELT | Extract → Load → **Transform** | All three orders |
+
+## Where does ETL fit in a data pipeline?
+
+A data pipeline can also schedule jobs, check data quality and deliver a BI report. In this example the report reads the table produced by ETL.
 
 ```mermaid
 graph LR
-    A(Raw Data Sources) -->|Collect Data| B(Data Cleaning)
-    B -->|Transform Data| C(Data Storage)
-    C -->|Analyze Data| D(BI Report)
-    D --> E(Decision Making)
+    A[Orders CSV] -->|Extract| B[Order records]
+    B -->|Transform| C[Daily totals]
+    C -->|Load| D[Reporting table]
+    D --> E[Sales dashboard]
 ```
 
-## Tools for ETL
+## Which tools handle each step?
 
-### 1. **Python Libraries**
-- **Pandas**: For cleaning and transforming data.  
-- **Database Connectors**:  
-  - **pymysql** (MySQL)  
-  - **pymongo** (MongoDB)  
-- **Web Scraping**:  
-  - **requests**, **Beautiful Soup**, **selenium**
+- **Extract** records with Python database connectors such as PyMySQL or an HTTP client such as Requests.
+- **Transform** small datasets with pandas, distribute large batch jobs with Spark or process streams of events with Flink.
+- **Load** a prepared file into a warehouse. Try [loading a CSV into BigQuery](../GCP/05_BigQuery/01_Create_Dataset_and_Load_Data.md).
+- **Schedule and monitor** the steps with [Airflow 3](../Orchestration/AirFlow3/Airflow3.md) or [Prefect](../Orchestration/Prefect/Prefect.md). A single batch script can also run as a [Cloud Run Job](../GCP/09_Cloud_Run/03_Run_Cloud_Run_Jobs.md).
 
-### 2. **ETL Orchestration Tools**
-- **Airflow**: Schedules and monitors ETL workflows.  
-- **Prefect**: Simplifies ETL pipelines and debugging.  
-- **dbt**: Focuses on transforming data with SQL.
-
-### 3. **Big Data Frameworks**
-- **Spark**: For large-scale data processing.  
-- **Flink**: For real-time data streaming.
+For more on the order of operations, see [Google Cloud’s comparison of ETL and ELT](https://cloud.google.com/learn/what-is-etl).

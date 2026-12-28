@@ -1,6 +1,7 @@
 ---
 slug: how-to-build-a-reliable-data-system
 title: "How to Build a Reliable Data System?"
+description: How a data team used validation, monitoring, automated deployments and shared metric definitions to make daily reports more reliable.
 authors: [uuboyscy]
 tags: [dbt, prefect, ci-cd, data-governance]
 ---

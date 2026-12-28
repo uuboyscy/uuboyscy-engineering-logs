@@ -1,20 +1,21 @@
 ---
 sidebar_position: 2
+sidebar_label: "What is Docker"
 ---
 
-# What is Docker
+# What Is Docker?
+
+Docker packages an application and its dependencies into an image. You can start multiple isolated containers from the same image.
 
 ![Untitled](What%20is%20Docker/Untitled.png)
 
-### About Docker
+## About Docker
 
-- Package the application (along with the operating system and environment) into an image, so it can be quickly launched as a container on different operating systems (with Docker installed) when needed, without worrying about environmental issues.
-- Developed by Golang
-- No Hypervisor
+Linux containers share the kernel of their Linux host, which can be a virtual machine on a desktop. See [Docker’s explanation of containers and virtual machines](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/).
 
 ![Untitled](What%20is%20Docker/Untitled%201.png)
 
-### Docker key word
+## Docker terminology
 
 - Image
 
@@ -22,7 +23,7 @@ sidebar_position: 2
 
 - Container
 
-    Container is an instance created via image, running in an isolated environment, which includes code, runtime, libraries, and environment variables mentioned above. It is an independent operating system, different from the host machine, where the commands used may also differ from those on the host machine.
+    A running instance of an image with its own processes and filesystem changes.
 
 - Repository
 

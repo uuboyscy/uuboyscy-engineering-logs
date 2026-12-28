@@ -1,6 +1,7 @@
 ---
 slug: from-airflow-to-prefect-choosing-the-right-orchestration-tool-for-your-workflow
 title: "From Airflow to Prefect: Choosing the Right Orchestration Tool for Your Workflow"
+description: A team running data pipelines on Windows and Linux compares Airflow DAGs with Prefect flows, task dependencies and monitoring for daily reports.
 authors: [uuboyscy]
 tags: [gcp, airflow, prefect]
 ---

@@ -1,5 +1,6 @@
 ---
 sidebar_position: 0
+description: 了解 Vertex AI 如何整合 Gemini 與 BigQuery ML，透過遠端模型和 SQL 處理資料表中的文字。
 ---
 
 # Vertex AI 簡介

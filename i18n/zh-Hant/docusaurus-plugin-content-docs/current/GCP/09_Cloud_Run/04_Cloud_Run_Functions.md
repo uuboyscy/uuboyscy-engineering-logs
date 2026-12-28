@@ -1,8 +1,9 @@
 ---
 sidebar_position: 4
+description: 用 Python 建立 HTTP 函式，設定執行環境與進入點，並了解何時適合直接部署完整的 Cloud Run 服務。
 ---
 
-# Cloud Run Functions
+# 用 Cloud Run functions 部署 Python 函式
 
 Cloud Run functions（Cloud Functions 第 2 代）適合部署單一事件 handler 或輕量 HTTP function。你提供 source code、runtime 與 entry point，Google 會協助建立 container 並部署成 Cloud Run service。
 

@@ -1,0 +1,50 @@
+{
+  "sidebar.tutorialSidebar.category.AI Services.link.generated-index.description": {
+    "message": "從 Google Cloud 的 AI 服務開始，認識基礎模型、Vertex AI 與生成式 AI 的整合方式。"
+  },
+  "sidebar.tutorialSidebar.category.machine-learning-basic.link.generated-index.description": {
+    "message": "用 Python 和 pandas 練習準備資料、處理欄位與建立機器學習特徵。"
+  },
+  "sidebar.tutorialSidebar.category.Docker Tutorial.link.generated-index.description": {
+    "message": "從映像檔與容器的關係開始，練習 Docker 指令、Dockerfile 和多容器部署。"
+  },
+  "sidebar.tutorialSidebar.category.FastAPI.link.generated-index.description": {
+    "message": "用 FastAPI 建立 Python API，處理 HTTP 請求並用 Jinja2 產生網頁。"
+  },
+  "sidebar.tutorialSidebar.category.Flask.link.generated-index.description": {
+    "message": "用 Flask 開發 Python 網站，處理請求、提供靜態檔案並套用 Jinja2 樣板。"
+  },
+  "sidebar.tutorialSidebar.category.GCP.link.generated-index.description": {
+    "message": "從 Google Cloud Storage 和 BigQuery 建立資料流程，再用 Cloud Run 部署服務或批次工作。"
+  },
+  "sidebar.tutorialSidebar.category.Git Advanced Usage.link.generated-index.description": {
+    "message": "用 Git worktree 同時處理多個分支，並練習找回遺失的提交與解決常見版本控制問題。"
+  },
+  "sidebar.tutorialSidebar.category.Git Commands.link.generated-index.description": {
+    "message": "從安裝 Git、建立第一個版本，到分支合併、衝突處理與 GitHub 協作。"
+  },
+  "sidebar.tutorialSidebar.category.GitHub Action.link.generated-index.description": {
+    "message": "使用 GitHub Actions 自動化測試與部署，並在 Ubuntu 上管理自架的 runner。"
+  },
+  "sidebar.tutorialSidebar.category.Machine Learning.link.generated-index.description": {
+    "message": "從資料準備和特徵工程開始，了解如何用 Python 建立機器學習流程。"
+  },
+  "sidebar.tutorialSidebar.category.Orchestration.link.generated-index.description": {
+    "message": "用 Airflow 或 Prefect 定義任務相依關係、安排執行時間與追蹤資料管線狀態。"
+  },
+  "sidebar.tutorialSidebar.category.Pandas Tutorial.link.generated-index.description": {
+    "message": "從建立 DataFrame 到合併表格、處理缺失值與讀取 SQL 查詢結果，逐步練習 pandas。"
+  },
+  "sidebar.tutorialSidebar.category.Tutorial - Basics.link.generated-index.description": {
+    "message": "學習在 Docusaurus 建立文件、網頁與部落格文章，並部署網站。"
+  },
+  "sidebar.tutorialSidebar.category.Tutorial - Extras.link.generated-index.description": {
+    "message": "練習管理 Docusaurus 的文件版本與多語系翻譯。"
+  },
+  "sidebar.tutorialSidebar.category.Vertex AI.link.generated-index.description": {
+    "message": "了解如何透過 BigQuery ML 遠端模型，在 SQL 查詢中呼叫 Vertex AI 的 Gemini 模型。"
+  },
+  "sidebar.tutorialSidebar.category.Web Crawler.link.generated-index.description": {
+    "message": "從 HTML 結構和 HTTP 請求開始，了解 Python 如何讀取、解析與整理網頁資料。"
+  }
+}

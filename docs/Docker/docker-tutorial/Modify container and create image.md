@@ -1,18 +1,21 @@
 ---
 sidebar_position: 11
+sidebar_label: "Modify container and create image"
 ---
 
-# Modify container and create image
+# Create an Image from a Docker Container
 
-# Commit a new image
+Use docker commit to capture changes to a container, test the resulting image and publish it to Docker Hub.
 
-## Start a container
+## Commit a new image
+
+### Start a container
 
 ```bash
 docker run -it -d --name custom-container python:3.11-slim-bullseye
 ```
 
-## Do something **in container**
+### Do something **in container**
 
 First get into container
 
@@ -49,7 +52,7 @@ Press CTRL + D or type exit to Exit the container
 
 ![Untitled](Modify%20container%20and%20create%20image/Untitled%204.png)
 
-## Commit
+### Commit
 
 How commit command works
 
@@ -84,7 +87,7 @@ docker commit <your container id> custom-image:latest
 
 ![Untitled](Modify%20container%20and%20create%20image/Untitled%207.png)
 
-## Try new image
+### Try new image
 
 ```bash
 docker run -it -d --name custom-container-2 custom-image:latest
@@ -94,9 +97,9 @@ vi --version
 
 ![Untitled](Modify%20container%20and%20create%20image/Untitled%208.png)
 
-# Publish image
+## Publish image
 
-## Login
+### Login
 
 - Create token
     
@@ -113,7 +116,7 @@ vi --version
     ```
     
 
-## Push
+### Push
 
 Now we have a custom image custom-image:latest.
 

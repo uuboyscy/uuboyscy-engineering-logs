@@ -1,10 +1,13 @@
 ---
 sidebar_position: 20
+sidebar_label: "read_sql"
 ---
 
-# read_sql
+# Load SQL Results into Pandas with read_sql()
 
-# Create connection
+Create a MySQL connection with SQLAlchemy and PyMySQL, then use pandas.read_sql() to load query results into a DataFrame.
+
+## Create connection
 
 ```python
 from urllib.parse import quote_plus
@@ -22,6 +25,6 @@ conn = create_engine(
 ).connect()
 ```
 
-# Load DataFrame via SQL
+## Load DataFrame via SQL
 
 ![Untitled](read_sql/Untitled.png)

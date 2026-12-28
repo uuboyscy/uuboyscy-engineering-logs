@@ -51,7 +51,7 @@ COPY job.py .
 CMD ["python", "job.py"]
 ```
 
-For the process of building and pushing the image, see [Build and Push a Container Image](./Build_and_Push_Image).
+For the process of building and pushing the image, see [Build and Push a Container Image](./01_Build_and_Push_Image.md).
 
 ## Step 2: Deploy a Job with `gcloud`
 

@@ -1,23 +1,26 @@
 ---
 sidebar_position: 12
+sidebar_label: "Dockerfile"
 ---
 
-# Dockerfile
+# Build an Image with a Dockerfile
 
-# About Dockerfile
+A Dockerfile describes how to build an image. Start from a base image, add files and specify the command to run when a container starts.
 
-## **What is a Dockerfile?**
+## About Dockerfile
+
+### **What is a Dockerfile?**
 
 - Just like a recipe. Docker follows it to create an environment where your application can run.
 - Dockerfile is a text file that contains a series of instructions and commands used by Docker to automatically build a new image.
 
-## **Why Use a Dockerfile?**
+### **Why Use a Dockerfile?**
 
 - Automation and Consistency: It automates the process of image creation, ensuring consistency and repeatability.
 - Version Control: You can track changes to the Dockerfile over time, similar to how you manage code, allowing you to understand how your Docker image evolves.
 - Customization: It allows you to create customized images based on your specific needs, starting from a base image and adding your own configurations, applications, and dependencies.
 
-# Components of Dockerfile
+## Components of Dockerfile
 
 1. **FROM**: Specifies the base image from which you are building. Every Dockerfile must start with a FROM instruction.
     - Example: **`FROM ubuntu:20.04`**
@@ -34,7 +37,7 @@ sidebar_position: 12
 7. **ENV**: Sets the environment variable.
     - Example: **`ENV FLASK_APP app.py`**
 
-# Dockerfile syntax
+## Dockerfile syntax
 
 - Create a file named `Dockerfile`
     
@@ -85,7 +88,7 @@ sidebar_position: 12
     ```
     
 
-# Build image with Dockerfile
+## Build image with Dockerfile
 
 - Build image with Dockerfile
     
@@ -113,7 +116,7 @@ sidebar_position: 12
     ```
     
 
-# Push Docker image to Registry (DockerHub)
+## Push Docker image to Registry (DockerHub)
 
 - Authenticate
     

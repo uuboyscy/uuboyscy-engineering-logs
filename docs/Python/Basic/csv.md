@@ -1,14 +1,18 @@
 ---
 sidebar_position: 2
-title: csv
+title: Reading CSV Files in Python
+sidebar_label: csv
+description: Read CSV rows with Python’s csv.reader and compare the input file with the records returned by the iterator.
 ---
 
-# Usage
+## Usage
 
 ```python
-csv_reader = reader(iterable [, dialect='excel'] [optional keyword args])
-for row in csv_reader:
-    process(row
+import csv
+
+lines = ['"001","Allen",22,175', '"002","Jack",25,180']
+for row in csv.reader(lines):
+    print(row)
 ```
 
 ```
@@ -23,7 +27,7 @@ of the CSV file (which can span multiple input lines).
 
 ```
 
-# Example
+## Example
 
 example.csv
 

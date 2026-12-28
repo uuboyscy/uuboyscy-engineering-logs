@@ -1,16 +1,17 @@
 ---
 sidebar_position: 1
+sidebar_label: "Installation"
 ---
 
-# Installation
+# Installing Pandas
 
-# Installation
+Install pandas with pip to load tabular data, filter rows, combine tables and apply Python functions to columns.
 
 ```bash
 pip install pandas
 ```
 
-# About Pandas
+## About Pandas
 
 - Load data into DataFrame.
 - Simple command to filter data, merge data, and apply functions to data.

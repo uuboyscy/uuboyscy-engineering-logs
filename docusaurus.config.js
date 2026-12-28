@@ -1,5 +1,6 @@
 // @ts-check
 import { themes as prismThemes } from 'prism-react-renderer';
+import { contentLanguages, createSitemapItems } from './plugins/contentLanguages.js';
 
 const siteTitle = 'UCode';
 const siteByline = `${siteTitle} by UUBOYSCY`;
@@ -15,13 +16,14 @@ const config = {
   // baseUrl: '/uuboyscy-engineering-logs/', // Include trailing slash and your repository name
   url: 'https://docs.uuboyscy.dev',
   baseUrl: '/',
+  // GitHub Pages serves directory indexes and redirects slashless URLs.
+  trailingSlash: true,
 
   // GitHub pages deployment config
   organizationName: 'uuboyscy', // Your GitHub username
   projectName: 'uuboyscy-engineering-logs', // Your repository name
 
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
 
   i18n: {
     defaultLocale: 'en',
@@ -32,10 +34,16 @@ const config = {
     },
   },
 
+  plugins: [contentLanguages],
   presets: [
     [
       'classic',
       {
+        sitemap: {
+          createSitemapItems,
+          changefreq: null,
+          priority: null,
+        },
         docs: {
           sidebarPath: require.resolve('./sidebars.js'),
           exclude: ['**/10_Scrapy Guide.md', '**/11_Scrapy Pipeline.md'],
@@ -148,7 +156,6 @@ const config = {
       { property: 'og:image:alt', content: `${siteTitle} logo` },
       { name: 'twitter:image:alt', content: `${siteTitle} logo` },
       { name: 'author', content: 'UUBOY (uuboyscy / 施丞優)' },
-      { name: 'keywords', content: 'data engineering, big data, Python, Java, cloud architecture, data pipeline, consulting' },
     ],
   },
   headTags: [
@@ -214,7 +221,7 @@ const config = {
             '@id': 'https://docs.uuboyscy.dev/#person',
             name: 'UUBOY',
             alternateName: ['uuboy', 'uuboyscy', 'Allen Shi', '施丞優'],
-            url: 'https://docs.uuboyscy.dev',
+            url: 'https://docs.uuboyscy.dev/',
             jobTitle: 'Data Engineering Expert',
             sameAs: [
               'https://github.com/uuboyscy',
@@ -226,7 +233,7 @@ const config = {
           {
             '@type': 'WebSite',
             '@id': 'https://docs.uuboyscy.dev/#website',
-            url: 'https://docs.uuboyscy.dev',
+            url: 'https://docs.uuboyscy.dev/',
             name: siteTitle,
             alternateName: [siteByline],
             image: `https://docs.uuboyscy.dev/${socialImage}`,
@@ -238,6 +245,7 @@ const config = {
   ],
   markdown: {
     mermaid: true,
+    hooks: { onBrokenMarkdownLinks: 'warn' },
   },
   themes: ['@docusaurus/theme-mermaid'],
 };

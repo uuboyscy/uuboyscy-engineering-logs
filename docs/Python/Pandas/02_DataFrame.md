@@ -1,10 +1,11 @@
 ---
 sidebar_position: 2
+sidebar_label: "DataFrame"
 ---
 
-# DataFrame
+# Pandas DataFrames
 
-# DataFrame
+A pandas DataFrame is a two-dimensional table with labeled rows and columns. You can create one from records, change values and combine tables.
 
 ![Untitled](DataFrame/Untitled.png)
 
@@ -12,7 +13,7 @@ sidebar_position: 2
 - 二維結構，也就是表格
 - 包含 index 和 column
 
-# Example
+## Example
 
 [https://github.com/uuboyscy/course-datamining/blob/master/module_05_Pandas_introduction/00_pandas.ipynb](https://github.com/uuboyscy/course-datamining/blob/master/module_05_Pandas_introduction/00_pandas.ipynb)
 

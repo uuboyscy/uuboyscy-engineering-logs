@@ -1,5 +1,6 @@
 ---
 sidebar_position: 0
+description: Explore how Vertex AI connects Gemini to BigQuery through remote models and runs generative AI tasks from SQL.
 ---
 
 # Introduction to Vertex AI

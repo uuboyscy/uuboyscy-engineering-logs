@@ -1,14 +1,18 @@
+---
+description: Build a GitHub Actions workflow from a YAML file. Connect jobs, steps and triggers to run checks on pushes and pull requests.
+---
+
 # GitHub Actions Beginner Guide
 
-# **What is GitHub Actions?**
+## **What is GitHub Actions?**
 
 GitHub Actions is a **CI/CD (Continuous Integration/Continuous Deployment)** tool built into GitHub. It allows you to automate workflows, such as building, testing, and deploying your code.
 
 ---
 
-# **Key Concepts**
+## **Key Concepts**
 
-## **1. Workflow**
+### **1. Workflow**
 
 - A YAML file that defines the automation process.
 - Location: `.github/workflows/<workflow-name>.yml`
@@ -29,7 +33,7 @@ jobs:
 
 ---
 
-## **2. Jobs**
+### **2. Jobs**
 
 - A workflow is composed of one or more jobs.
 - Each job runs on a separate virtual machine.
@@ -54,7 +58,7 @@ jobs:
 
 ---
 
-## **3. Steps**
+### **3. Steps**
 
 - A sequence of commands or actions executed in a job.
 - Steps can include:
@@ -73,7 +77,7 @@ steps:
 
 ---
 
-## **4. Triggers**
+### **4. Triggers**
 
 - Define when the workflow runs.
 - Common triggers:
@@ -97,7 +101,7 @@ on:
 
 ---
 
-## **5. Runners**
+### **5. Runners**
 
 - The environment where jobs are executed.
 - Types:
@@ -106,9 +110,9 @@ on:
 
 ---
 
-# **Key Features for Beginners**
+## **Key Features for Beginners**
 
-## **1. Reusable Actions**
+### **1. Reusable Actions**
 
 Pre-defined actions shared on the [GitHub Marketplace](https://github.com/marketplace/actions).
 
@@ -121,7 +125,7 @@ steps:
 
 ---
 
-## **2. Environment Variables**
+### **2. Environment Variables**
 
 - Use `env` or predefined variables (e.g., `${{ github.event }}`).
 
@@ -137,7 +141,7 @@ steps:
 
 ---
 
-## **3. Secrets**
+### **3. Secrets**
 
 - Securely store sensitive data like API keys.
 - Access via `${{ secrets.<name> }}`.
@@ -152,7 +156,7 @@ steps:
 
 ---
 
-## **4. Artifacts**
+### **4. Artifacts**
 
 - Save files during a workflow for later use.
 - Upload with `actions/upload-artifact@v3`.
@@ -170,7 +174,7 @@ steps:
 
 ---
 
-## **5. Matrix Builds**
+### **5. Matrix Builds**
 
 - Test your code on multiple environments or configurations.
 
@@ -194,7 +198,7 @@ jobs:
 
 ---
 
-# **Typical Workflow Example**
+## **Typical Workflow Example**
 
 ```yaml
 name: Build and Test Workflow
@@ -227,7 +231,7 @@ jobs:
 
 ---
 
-# **Benefits of GitHub Actions**
+## **Benefits of GitHub Actions**
 
 1. **Easy Integration**: Built directly into GitHub.
 2. **Automation**: Automates repetitive tasks like testing and deployment.
@@ -236,7 +240,7 @@ jobs:
 
 ---
 
-# **Helpful Tips for Beginners**
+## **Helpful Tips for Beginners**
 
 1. **Start Small**: Begin with simple workflows like running a script.
 2. **Use Pre-built Actions**: Explore the GitHub Marketplace.
