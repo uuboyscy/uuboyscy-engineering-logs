@@ -37,4 +37,4 @@ Use **Selenium with Google Chrome** to control a browser: click buttons, enter t
 
 **Example:** Click **Load more**, wait for new products to appear, then collect their names.
 
-Use `requests` when it can retrieve the data directly. Use Selenium when browser interaction is needed. it is usually slower and uses more resources.
+Use `requests` if it can get the data directly. A browser usually takes more time and memory. If you need to click a button and wait for the page to change, try the [Selenium guide](/Web%20Crawler/09_Selenium%20Guide.md).
