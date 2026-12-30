@@ -7,6 +7,7 @@ on:
   pull_request:
     branches:
       - main
+      - develop
 
 jobs:
   deploy:
@@ -26,6 +27,9 @@ jobs:
 
       - name: Build website
         run: npm run build
+
+      - name: Check SEO metadata
+        run: npm run check:seo
 
       # Popular action to deploy to GitHub Pages:
       # Docs: https://github.com/peaceiris/actions-gh-pages#%EF%B8%8F-docusaurus
