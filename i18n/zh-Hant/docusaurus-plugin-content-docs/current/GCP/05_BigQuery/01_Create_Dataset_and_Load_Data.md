@@ -126,7 +126,12 @@ bq --location=asia-east1 mk \
   PROJECT_ID:tkr101
 ```
 
-## Step 7: Load a Native Table in the Console
+## Step 7: Load a Native Table
+
+`sell.csv` **只要載入一次**。請從 **7A（Console）** 和 **7B（CLI）** 選一種方式，完成後直接到第 8 步。
+兩種方式都會寫入 `tkr101.sales`。如果在 Console 載入後又執行 `bq load`，預設會把同樣的 4 筆資料再加一次。
+
+### 7A. Use the console {#step-7-load-a-native-table-in-the-console}
 
 1. 在 Dataset `tkr101` 旁點選 **More** → **Create table**。
 2. Source 選擇 **Google Cloud Storage**。
@@ -142,9 +147,11 @@ bq --location=asia-east1 mk \
 8. 在 Advanced options 將 **Header rows to skip** 設為 `1`。
 9. 點選 **Create table**。
 
-## Step 8: Load a Native Table with `bq`
+完成後請跳過 7B，直接到第 8 步。
 
-也可以使用 CLI 執行 load job：
+### 7B. Use the CLI {#step-8-load-a-native-table-with-bq}
+
+只有在跳過 7A 的情況下，才需要執行以下指令。
 
 ```bash
 bq --location=asia-east1 load \
@@ -167,9 +174,24 @@ bq ls PROJECT_ID:tkr101
 bq show PROJECT_ID:tkr101.sales
 ```
 
-## Step 9: Verify the Data
+## Step 8: Verify the Data {#step-9-verify-the-data}
 
-在 BigQuery Query editor 使用 Standard SQL：
+在 BigQuery Query editor 把 `PROJECT_ID` 換成自己的專案 ID。先查詢資料總筆數，以及有幾個不同的商品編號。
+
+```sql
+SELECT
+  COUNT(*) AS total_rows,
+  COUNT(DISTINCT product_id) AS unique_products
+FROM `PROJECT_ID.tkr101.sales`;
+```
+
+| total_rows | unique_products |
+| ---: | ---: |
+| 4 | 4 |
+
+這份 CSV 的每個商品編號只出現一次。如果看到 **8 筆資料，卻只有 4 個不同的商品編號**，先檢查是否載入了兩次。就算每筆資料都重複，平均價格也可能一樣。
+
+接著依照價格從高到低列出商品。
 
 ```sql
 SELECT
@@ -181,7 +203,7 @@ FROM `PROJECT_ID.tkr101.sales`
 ORDER BY price DESC;
 ```
 
-也可以先檢查資料筆數與價格統計：
+最後查看各類別的商品數量、平均價格與最高價格。
 
 ```sql
 SELECT

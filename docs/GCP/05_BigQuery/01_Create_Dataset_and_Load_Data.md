@@ -125,7 +125,12 @@ bq --location=asia-east1 mk \
   PROJECT_ID:tkr101
 ```
 
-## Step 7: Load a Native Table in the Console
+## Step 7: Load a Native Table
+
+Load `sell.csv` **once**. Choose **7A** (console) or **7B** (CLI), then go to Step 8.
+Both methods write to `tkr101.sales`. If you run `bq load` after the console load, it adds the same four rows again by default.
+
+### 7A. Use the console {#step-7-load-a-native-table-in-the-console}
 
 1. Next to the `tkr101` dataset, click **More** → **Create table**.
 2. For the source, select **Google Cloud Storage**.
@@ -141,9 +146,11 @@ bq --location=asia-east1 mk \
 8. Under Advanced options, set **Header rows to skip** to `1`.
 9. Click **Create table**.
 
-## Step 8: Load a Native Table with `bq`
+Go to Step 8. Skip 7B.
 
-You can also run the load job from the CLI:
+### 7B. Use the CLI {#step-8-load-a-native-table-with-bq}
+
+Run this command only if you skipped 7A.
 
 ```bash
 bq --location=asia-east1 load \
@@ -166,9 +173,24 @@ Check the schema:
 bq show PROJECT_ID:tkr101.sales
 ```
 
-## Step 9: Verify the Data
+## Step 8: Verify the Data {#step-9-verify-the-data}
 
-In the BigQuery query editor, run Standard SQL:
+In the BigQuery query editor, replace `PROJECT_ID` with your project ID. Count the rows and the different product IDs in the table.
+
+```sql
+SELECT
+  COUNT(*) AS total_rows,
+  COUNT(DISTINCT product_id) AS unique_products
+FROM `PROJECT_ID.tkr101.sales`;
+```
+
+| total_rows | unique_products |
+| ---: | ---: |
+| 4 | 4 |
+
+Each product appears once in this CSV. If you see **8 rows but only 4 product IDs**, check whether you loaded the file twice. The average price can stay the same even when every row appears twice.
+
+Now list the products from the highest price to the lowest.
 
 ```sql
 SELECT
@@ -180,7 +202,7 @@ FROM `PROJECT_ID.tkr101.sales`
 ORDER BY price DESC;
 ```
 
-You can also check the row count and price statistics first:
+Check the count and prices for each category.
 
 ```sql
 SELECT
