@@ -175,7 +175,5 @@ Prefect’s simplicity, flexibility, and user-friendly design make it ideal for 
 
 ## Try both tools
 
-These two guides are in English.
-
 - [Run Airflow 3 in Docker](/docs/Orchestration/AirFlow3/) and build a DAG with Python.
 - [Build a Prefect flow](/docs/Orchestration/Prefect/) and schedule it in Prefect Cloud.
