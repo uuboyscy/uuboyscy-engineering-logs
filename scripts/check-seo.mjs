@@ -11,7 +11,7 @@ const pages = new Map();
 for (const file of ['404.html', 'zh-Hant/404.html']) {
   const $ = load(read(file));
   assert.match($('meta[name="robots"]').attr('content') ?? '', /noindex/, file);
-  assert.equal($('link[rel="canonical"], link[hreflang]').length, 0, file);
+  assert.equal($('link[rel="canonical"], link[hreflang], [data-language-fallback]').length, 0, file);
 }
 
 for (const file of ['sitemap.xml', 'zh-Hant/sitemap.xml']) {
@@ -47,6 +47,17 @@ for (const file of fs.readdirSync('build', { recursive: true })) {
   assert.equal($('link[rel="canonical"]').length, 1, file);
   assert.equal($('meta[property="og:url"]').attr('content'), canonical, file);
   assert.equal(listed.has(url), !noindex && canonical === url, file);
+
+  const isArticle = $('html.docs-doc-page article .theme-doc-markdown, html.blog-post-page article .markdown').length > 0;
+  const expectsNotice = isArticle && url !== canonical && file.startsWith('zh-Hant/') && language === 'en';
+  const notice = $('[data-language-fallback]');
+  assert.equal(notice.length, expectsNotice ? 1 : 0, file);
+  if (expectsNotice) {
+    assert.equal(notice.closest('article').length, 1, file);
+    assert.equal(notice.attr('lang'), 'zh-Hant', file);
+    assert.match(notice.text(), /本文目前為英文/, file);
+    assert.equal(notice.find('a[hreflang="en"]').attr('href'), canonical, file);
+  }
   if (noindex) continue;
 
   assert.equal($('h1').length, 1, file);
