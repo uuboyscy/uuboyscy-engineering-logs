@@ -1,8 +1,9 @@
 ---
 sidebar_position: 3
+description: 比較 Cloud Run Job 與 Service，練習建立、執行與檢查批次工作，了解 ETL 或定期報表程式如何回報執行結果。
 ---
 
-# Run Batch Work with Cloud Run Jobs
+# 用 Cloud Run Jobs 執行批次任務
 
 Cloud Run Job 適合執行「有開始、有結束」的 container workload，例如 ETL、資料匯入、備份、爬蟲與定期報表。
 
@@ -51,7 +52,7 @@ COPY job.py .
 CMD ["python", "job.py"]
 ```
 
-建立並推送 image 的流程，請參考 [Build and Push a Container Image](./Build_and_Push_Image)。
+建立並推送 image 的流程，請參考[建置並推送容器映像檔](./01_Build_and_Push_Image.md)。
 
 ## Step 2: Deploy a Job with `gcloud`
 

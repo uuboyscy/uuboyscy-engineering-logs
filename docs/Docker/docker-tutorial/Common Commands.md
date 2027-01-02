@@ -1,12 +1,15 @@
 ---
 sidebar_position: 6
+sidebar_label: "Common Commands"
 ---
 
-# Common Commands
+# Common Linux Commands
 
-# **Command Introduction**
+Use the Linux shell to navigate directories, inspect files, change permissions and search text while working with containers.
 
-## **Basic Commands:**
+## **Command Introduction**
+
+### **Basic Commands:**
 
 - **`pwd`**: Display the current working directory.
 - **`touch`**: Create a file.
@@ -36,7 +39,7 @@ sidebar_position: 6
     - **`chown user:group file.txt`** changes the owner of **`file.txt`** to **`user`** and the group to **`group`**.
     - chown allenshi:allenshi test.txt
 
-## **Advanced Commands:**
+### **Advanced Commands:**
 
 - **`grep`**: Text search.
     - **`grep "error" logfile.log`** searches for lines containing "error" in **`logfile.log`**.

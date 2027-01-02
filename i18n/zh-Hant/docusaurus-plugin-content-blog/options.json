@@ -1,0 +1,8 @@
+{
+  "title": {
+    "message": "部落格"
+  },
+  "description": {
+    "message": "閱讀 UCode 的數據工程與雲端架構文章，學習如何建置可靠的 Data Pipeline。"
+  }
+}

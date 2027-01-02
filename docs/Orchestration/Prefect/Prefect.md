@@ -1,11 +1,17 @@
-# Prefect
+---
+sidebar_label: "Prefect"
+---
 
-# Demo Repository
+# Building and Scheduling Prefect Flows
+
+Turn Python functions into Prefect tasks, combine them in a flow and use Prefect Cloud to schedule and monitor runs.
+
+## Demo Repository
 https://github.com/uuboyscy/prefect-demo
 
-# Quick start
+## Quick start
 
-## Register
+### Register
 
 [https://www.prefect.io](https://www.prefect.io/)
 
@@ -18,7 +24,7 @@ Login with OTP
 
 ![login-locally](Prefect/login-locally.png)
 
-## Get token
+### Get token
 
 - Click `API keys`\
 ![api-key](Prefect/api-key.png)
@@ -32,7 +38,7 @@ Login with OTP
 - Login with token
 ![login-command](Prefect/login-command.png)
 
-## Develop environment
+### Develop environment
 
 Clone this repository for development\
 [https://github.com/uuboyscy/prefect-demo](https://github.com/uuboyscy/prefect-demo)
@@ -44,14 +50,14 @@ prefect cloud login --k <your token>
 
 ![login-command-on-terminal](Prefect/login-command-on-terminal.png)
 
-## Get Start for Your First Flow
+### Get Start for Your First Flow
 Go back to home page and click `Get started`
 ![home-page](Prefect/home-page.png)
 ![auth](Prefect/auth-green.png)
 You will find the authentication turn green.\
 Press `Next` and follow the steps, then you can create the first flow.
 
-# Flow and task
+## Flow and task
 
 f_01_quick_start.py
 
@@ -151,9 +157,9 @@ if __name__ == "__main__":
 
 ![flow-run-graph-async](Prefect/flow-run-graph-async.png)
 
-# Register flow
+## Register flow
 
-## Work pool and worker
+### Work pool and worker
 
 - Create a work Pool `test` and Queue `docker-deployment`
     ![create-work-pool](Prefect/create-work-pool.png)
@@ -170,14 +176,14 @@ if __name__ == "__main__":
     prefect worker start --pool "test-process"
     ```
 
-## Block
+### Block
 
 - Create a GitHub Repository Block
     ![block-page](Prefect/block-page.png)
     ![block-list](Prefect/block-list.png)
 
 
-## Build Deployment
+### Build Deployment
 ```python
 from flows.test.hello_world_flow import hello_world_flow
 
@@ -198,11 +204,11 @@ if __name__ == "__main__":
 ```
 
 
-# Schedule
+## Schedule
 
 - Setup on web GUI
     ![schedule-page](Prefect/schedule-page.png)
 
-# Prefect cloud status
+## Prefect cloud status
 
 [https://prefect.status.io](https://prefect.status.io/)

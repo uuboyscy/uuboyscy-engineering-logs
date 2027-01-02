@@ -1,8 +1,11 @@
 ---
 sidebar_position: 0
+sidebar_label: "Pandas overview"
 ---
 
-# Table of contents
+# Pandas Tutorial for Data Analysis
+
+Start with Series and DataFrames, then practice reading files, handling missing values, joining tables and querying MySQL with pandas.
 
 ## Resource
 [https://drive.google.com/drive/folders/1i0KO0m400oQny932HpyJ9ys8zBiPmdd-?usp=sharing](https://drive.google.com/drive/folders/1i0KO0m400oQny932HpyJ9ys8zBiPmdd-?usp=sharing)
@@ -15,11 +18,11 @@ sidebar_position: 0
 
 ### DataFrame
 
-[DataFrame](02_DataFrame.md)
+[DataFrame](/Python/Pandas/02_DataFrame.md)
 
 ### Series
 
-[Series](03_Series.md)
+[Series](/Python/Pandas/03_Series.md)
 
 ### Copy DataFrame
 
@@ -89,11 +92,11 @@ sidebar_position: 0
 
 ### PyMySQL
 
-[PyMySQL](18_PyMySQL.md)
+[PyMySQL](/Python/Pandas/18_PyMySQL.md)
 
 ### SQLAlchemy
 
-[SQLAlchemy](19_SQLAlchemy.md)
+[SQLAlchemy](/Python/Pandas/19_SQLAlchemy.md)
 
 ## SQL in Pandas
 

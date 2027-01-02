@@ -1,8 +1,9 @@
 ---
 sidebar_position: 2
+description: 練習在 Cloud Run 部署 HTTP 服務，設定容器與存取權限，並透過服務網址驗證部署結果。
 ---
 
-# Deploy a Cloud Run Service
+# 部署 Cloud Run 服務
 
 Cloud Run Service 適合提供 HTTP API、網站、Webhook 或其他需要等待 request 的應用程式。
 

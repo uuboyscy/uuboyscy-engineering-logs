@@ -1,8 +1,9 @@
 ---
 sidebar_position: 3
+description: Use Jinja2Templates and TemplateResponse to pass data from a FastAPI route to an HTML template. Keep the page layout separate from request handling.
 ---
 
-# Render HTML Templates with Jinja2
+# Render Jinja2 Templates in FastAPI
 
 Returning long HTML strings from route functions works for small tests, but it quickly becomes hard to read and maintain. Like Flask, FastAPI can use Jinja2 templates so Python routes focus on request handling while HTML stays in separate files.
 

@@ -1,16 +1,19 @@
 ---
 sidebar_position: 4
+sidebar_label: "Quick Start"
 ---
 
-# Quick Start
+# Docker Quick Start
 
-# Installation
+Install Docker, verify the installation, download an image and run your first container from the command line.
 
-## Install Docker
+## Installation
+
+### Install Docker
 
 [https://docs.docker.com/engine/install/](https://docs.docker.com/engine/install/)
 
-## Show version
+### Show version
 
 ```bash
 docker --version
@@ -18,7 +21,7 @@ docker --version
 
 ![Untitled](Quick%20Start/Untitled.png)
 
-## Check image
+### Check image
 
 ```bash
 docker images
@@ -26,11 +29,11 @@ docker images
 
 ![Untitled](Quick%20Start/Untitled%201.png)
 
-第一次安裝 Docker 只會看到最上方  REPOSITORY    TAG    IMAGE ID    CREATED    SIZE  這排
+If you have no local images, `docker images` shows only the column headers.
 
-# Quick start
+## Quick start
 
-## Download image
+### Download image
 
 - DockerHub
     
@@ -48,7 +51,7 @@ docker images
     docker pull python:3.12-slim-bullseye
     ```
     
-- 查看 Docker image
+- List local images
     
     ```bash
     docker images
@@ -59,7 +62,7 @@ docker images
     A new python repository appears, and it has a tag 3.12-slim-bullseye
     
 
-## Manipulate container
+### Manipulate container
 
 - Check running container
     

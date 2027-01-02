@@ -6,12 +6,12 @@ facebook:
 hello:
   label: Hello
   permalink: /hello
-  description: Hello tag description
+  description: 認識 UCode 的作者與開始撰寫工程筆記的緣由。
 
 docusaurus:
   label: Docusaurus
   permalink: /docusaurus
-  description: Docusaurus tag description
+  description: 關於使用 Docusaurus 經營技術部落格的筆記。
 
 hola:
   label: Hola
@@ -31,22 +31,22 @@ docker:
 airflow:
   label: Airflow
   permalink: /airflow
-  description: Airflow tag description
+  description: 從 Airflow DAG 與任務相依關係，看跨平台排程資料管線時的取捨。
 
 prefect:
   label: Prefect
   permalink: /prefect
-  description: Prefect tag description
+  description: 用 Prefect 建立 Python 工作流程、安排任務與監控資料管線的實務經驗。
 
 gcp:
   label: GCP
   permalink: /gcp
-  description: GCP tag description
+  description: 從排程到資料分析，了解 Google Cloud 在資料工程工作流程中的角色。
 
 aws:
   label: AWS
   permalink: /aws
-  description: AWS tag description
+  description: 了解 AWS 雲端服務如何改變資料工程團隊的工作方式。
 
 python:
   label: Python
@@ -56,12 +56,12 @@ python:
 hadoop:
   label: Hadoop
   permalink: /hadoop
-  description: Hadoop tag description
+  description: 記錄在 Hadoop 上執行 Hive 查詢，以及將批次工作移轉到 Spark 的經驗。
 
 spark:
   label: Spark
   permalink: /spark
-  description: Spark tag description
+  description: 從 Spark 移轉案例，了解如何平行執行 SQL 與安排工作佇列。
 
 devops:
   label: DevOps
@@ -71,9 +71,24 @@ devops:
 ci-cd:
   label: CI/CD
   permalink: /ci-cd
-  description: CI/CD tag description
+  description: 了解自動化測試與部署如何協助團隊維護可靠的資料管線。
 
 dbt:
   label: dbt
   permalink: /dbt
-  description: dbt tag description
+  description: 使用 dbt 建立資料模型、測試轉換結果，並記錄資料表之間的相依關係。
+
+data-governance:
+  label: 資料治理
+  permalink: /data-governance
+  description: 透過一致的指標定義與資料品質檢查，提升業務報表的可信度。
+
+data-engineering:
+  label: 資料工程
+  permalink: /data-engineering
+  description: 資料工程師如何設計資料管線、定義指標與檢查 AI 產生的 SQL。
+
+ai:
+  label: AI
+  permalink: /ai
+  description: 語言模型如何運用業務情境與中繼資料生成 SQL。

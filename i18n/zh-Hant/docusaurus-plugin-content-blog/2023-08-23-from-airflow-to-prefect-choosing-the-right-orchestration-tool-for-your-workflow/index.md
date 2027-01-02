@@ -1,6 +1,7 @@
 ---
 slug: from-airflow-to-prefect-choosing-the-right-orchestration-tool-for-your-workflow
 title: "From Airflow to Prefect: Choosing the Right Orchestration Tool for Your Workflow"
+description: A team running data pipelines on Windows and Linux compares Airflow DAGs with Prefect flows, task dependencies and monitoring for daily reports.
 authors: [uuboyscy]
 tags: [gcp, airflow, prefect]
 ---
@@ -171,3 +172,8 @@ Below is a side-by-side comparison of the same workflow implemented in `Airflow`
 Prefect’s simplicity, flexibility, and user-friendly design make it ideal for diverse teams and hybrid environments. By transitioning to Prefect, we unified our workflows, empowered analysts, and improved scalability—proving that the right tool can transform the way we work.
 
 ---
+
+## Try both tools
+
+- [Run Airflow 3 in Docker](/docs/Orchestration/AirFlow3/) and build a DAG with Python.
+- [Build a Prefect flow](/docs/Orchestration/Prefect/) and schedule it in Prefect Cloud.

@@ -1,8 +1,9 @@
 ---
 sidebar_position: 0
+description: 比較 BigQuery 與 Cloud SQL、原生表與外部表，了解專案、資料集與資料表的關係，並規劃從 Cloud Storage 到報表的資料流程。
 ---
 
-# Introduction to BigQuery
+# BigQuery 入門與資料表選擇
 
 BigQuery 是 Google Cloud 提供的無伺服器（serverless）資料倉儲，適合用 SQL 分析大量資料。你不需要先建立 VM 或管理資料庫主機，只要準備好資料表，就能直接執行查詢。
 

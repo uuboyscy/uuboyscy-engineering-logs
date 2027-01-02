@@ -1,8 +1,14 @@
-# Airflow 2
+---
+sidebar_label: "Airflow 2"
+---
+
+# Apache Airflow 2 with Docker
+
+Run Airflow 2.11 in Docker, define a DAG with operators and task dependencies, and add notifications to a data pipeline.
 
 [https://airflow.apache.org/docs/docker-stack/index.html](https://airflow.apache.org/docs/docker-stack/index.html)
 
-# Start Airflow standalone with Docker
+## Start Airflow standalone with Docker
 
 - Create develop folder
     - Git clone from [https://github.com/uuboyscy/airflow-demo](https://github.com/uuboyscy/airflow-demo)
@@ -59,9 +65,9 @@
     ![Untitled](Untitled.png)
     
 
-# Quick start
+## Quick start
 
-## DAG
+### DAG
 
 d_01_example_dag.py
 
@@ -116,7 +122,7 @@ task1_obj >> task2_obj
 
 ```
 
-## Operator
+### Operator
 
 ```python
 task3_obj = BashOperator(
@@ -126,7 +132,7 @@ task3_obj = BashOperator(
 )
 ```
 
-## Dependency
+### Dependency
 
 d_02_example_dag_dependency.py
 
@@ -189,7 +195,7 @@ task1_obj >> task3_obj
 
 ```
 
-## Pass parameters
+### Pass parameters
 
 d_03_example_pass_parameters.py
 
@@ -250,7 +256,7 @@ task1_obj >> task2_obj
 
 ```
 
-## Decorator
+### Decorator
 
 d_04_example_dag_decorator.py
 
@@ -377,7 +383,7 @@ d_06_example_pass_parameters_cli()
 
 ```
 
-## Data Pipeline
+### Data Pipeline
 
 d_07_example_data_pipeline.py
 
@@ -447,11 +453,11 @@ d_07_example_data_pipeline()
 
 ```
 
-# Notification
+## Notification
 
 [https://airflow.apache.org/docs/apache-airflow/2.6.0/howto/notifications.html](https://airflow.apache.org/docs/apache-airflow/2.6.0/howto/notifications.html)
 
-## Try import from utils
+### Try import from utils
 
 utils/testutils.py
 
@@ -505,7 +511,7 @@ d_08_example_import_utils()
 
 ```
 
-## Implement
+### Implement
 
 utils/my_notifier.py
 
@@ -534,7 +540,7 @@ class MyNotifier(BaseNotifier):
 
 ```
 
-## Apply
+### Apply
 
 d_09_example_notification.py
 
@@ -582,9 +588,9 @@ def d_09_example_notification():
 d_09_example_notification()
 ```
 
-# Manage tasks
+## Manage tasks
 
-## Import tasks
+### Import tasks
 
 tasks/test_tasks.py
 
@@ -644,7 +650,7 @@ def d_10_example_import_tasks():
 d_10_example_import_tasks()
 ```
 
-## TaskGroup
+### TaskGroup
 
 d_11_example_import_taskgroup.py
 

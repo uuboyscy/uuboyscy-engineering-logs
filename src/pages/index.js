@@ -1,12 +1,11 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import clsx from 'clsx';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import Layout from '@theme/Layout';
+import CertificationsSection from '@site/src/components/CertificationsSection';
+import HomepageLayout from '@site/src/components/HomepageLayout';
 import Head from '@docusaurus/Head';
 import styles from './index.module.css';
 
 function HomepageHeader() {
-  const { siteConfig } = useDocusaurusContext();
   return (
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
@@ -115,7 +114,7 @@ function GitHubStatsSection() {
             decoding="async"
           /> */}
           <img
-            src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=uuboyscy&theme=zenburn"
+            src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=uuboyscy&theme=zenburn"
             alt="GitHub Status"
             className={styles.githubImage}
             loading="lazy"
@@ -138,59 +137,6 @@ function FunFactsSection() {
           <li>💪 Exercise or die. The gym keeps me alive.</li>
           <li>🌏 Make data great again.</li>
         </ul>
-      </div>
-    </section>
-  );
-}
-
-function CredlyBadge({ badgeId, width = 150, height = 270 }) {
-  useEffect(() => {
-    if (typeof window === 'undefined') {
-      return;
-    }
-
-    const scriptId = 'credly-embed-script';
-    const existingScript = document.getElementById(scriptId);
-
-    if (!existingScript) {
-      const script = document.createElement('script');
-      script.src = 'https://cdn.credly.com/assets/utilities/embed.js';
-      script.async = true;
-      script.id = scriptId;
-      document.body.appendChild(script);
-      return;
-    }
-
-    if (window.Credly && typeof window.Credly.init === 'function') {
-      window.Credly.init();
-    }
-  }, [badgeId]);
-
-  return (
-    <div
-      className={styles.credlyBadge}
-      data-iframe-width={width}
-      data-iframe-height={height}
-      data-share-badge-id={badgeId}
-      data-share-badge-host="https://www.credly.com"
-    />
-  );
-}
-
-function CertificationsSection() {
-  return (
-    <section className={clsx(styles.section, styles.certSection)}>
-      <div className="container">
-        <div className={styles.certGrid}>
-          <div className={styles.certItem}>
-            <CredlyBadge badgeId="9b35c86d-d0d7-4efb-97d8-44e5ca898d00" />
-            <p><b>Google Cloud Certified - Professional Data Engineer</b></p>
-          </div>
-          <div className={styles.certItem}>
-            <CredlyBadge badgeId="1154524b-934a-4316-9033-9628fd9ed6f0" />
-            <p><b>Google Cloud Certified - Professional Cloud Architect</b></p>
-          </div>
-        </div>
       </div>
     </section>
   );
@@ -238,9 +184,9 @@ function ExperienceSection() {
 
 export default function Home() {
   return (
-    <Layout
-      title="uuboy (uuboyscy) | Data Engineering Logs"
-      description="Personal tech logs and portfolio of UUBOY (uuboyscy / Allen Shi). Expert Data Engineer specializing in cloud-native data architecture, scalable pipelines, and data governance.">
+    <HomepageLayout
+      title="UCode | Data Engineering & Programming Tutorials"
+      description="Learn data engineering and programming with UUBOY (uuboyscy / Allen Shi) on UCode. Explore cloud architecture, scalable data pipelines, and data governance.">
       <Head>
         <script src="https://cloud.google.com/ai/gen-app-builder/client?hl=en_US"></script>
       </Head>
@@ -255,8 +201,8 @@ export default function Home() {
         <GitHubStatsSection />
         <FunFactsSection />
         <ExperienceSection />
-        <CertificationsSection />
+        <CertificationsSection title="Certifications" linkLabel="View on Credly" />
       </main>
-    </Layout>
+    </HomepageLayout>
   );
 }

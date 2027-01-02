@@ -1,19 +1,21 @@
 import React from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import styles from './index.module.css';
 
 function AboutHeader() {
+  const { siteConfig } = useDocusaurusContext();
   return (
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
         <Heading as="h1" className="hero__title">
-          關於 UUBOYSCY Engineering Logs
+          關於 UCode
         </Heading>
         <p className="hero__subtitle">
-          分享數據工程與相關開發工具的技術文件與工程筆記。
+          {siteConfig.tagline} 跟著實作教學和程式碼範例學習數據工程。
         </p>
         <div className={styles.buttons} style={{ gap: '1rem', flexWrap: 'wrap' }}>
           <Link
@@ -36,14 +38,14 @@ export default function AboutThisPage() {
   return (
     <Layout
       title="關於本站"
-      description="認識 UUBOYSCY Engineering Logs（docs.uuboyscy.dev）：由 UUBOY（uuboyscy / 施丞優）維護的數據工程技術文件與部落格網站。">
+      description="UCode（docs.uuboyscy.dev）是由 UUBOY（uuboyscy / 施丞優）維護的雙語數據工程技術文件與部落格網站。">
       <AboutHeader />
       <main>
         <section className={clsx(styles.section, 'margin-vert--lg')}>
           <div className="container">
             <Heading as="h2">本站簡介</Heading>
             <p>
-              <b>UUBOYSCY Engineering Logs</b> 是由 <b>UUBOY（uuboyscy / 施丞優 / Allen Shi）</b> 維護的個人技術文件與部落格網站，
+              <b>UCode</b> 是由 <b>UUBOY（uuboyscy / 施丞優 / Allen Shi）</b> 維護的個人技術文件與部落格網站，
               整理數據工程與軟體開發相關的實作教學、參考指南與工程筆記。
             </p>
           </div>

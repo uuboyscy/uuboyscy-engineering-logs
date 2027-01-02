@@ -1,9 +1,14 @@
 // @ts-check
 import { themes as prismThemes } from 'prism-react-renderer';
+import { contentLanguages, createSitemapItems } from './plugins/contentLanguages.js';
+
+const siteTitle = 'UCode';
+const siteByline = `${siteTitle} by UUBOYSCY`;
+const socialImage = 'img/icons/icon-512.png';
 
 const config = {
-  title: 'UUBOYSCY ENGINEERING LOGS', // Update the title
-  tagline: 'Learn data engineering and more!', // Update the tagline
+  title: siteTitle,
+  tagline: 'You code.',
   favicon: 'img/favicon.ico',
 
   // The URL where your site will be deployed
@@ -11,13 +16,14 @@ const config = {
   // baseUrl: '/uuboyscy-engineering-logs/', // Include trailing slash and your repository name
   url: 'https://docs.uuboyscy.dev',
   baseUrl: '/',
+  // GitHub Pages serves directory indexes and redirects slashless URLs.
+  trailingSlash: true,
 
   // GitHub pages deployment config
   organizationName: 'uuboyscy', // Your GitHub username
   projectName: 'uuboyscy-engineering-logs', // Your repository name
 
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
 
   i18n: {
     defaultLocale: 'en',
@@ -28,15 +34,23 @@ const config = {
     },
   },
 
+  plugins: [contentLanguages],
   presets: [
     [
       'classic',
       {
+        sitemap: {
+          createSitemapItems,
+          changefreq: null,
+          priority: null,
+        },
         docs: {
           sidebarPath: require.resolve('./sidebars.js'),
           exclude: ['**/10_Scrapy Guide.md', '**/11_Scrapy Pipeline.md'],
         },
         blog: {
+          blogDescription: 'Read UCode articles on data engineering, cloud architecture, and building reliable data pipelines.',
+          feedOptions: { title: siteTitle },
           showReadingTime: true,
           blogSidebarTitle: 'All Posts',
           blogSidebarCount: 'ALL', // Show all posts in the sidebar
@@ -53,16 +67,16 @@ const config = {
   ],
 
   themeConfig: {
-    image: 'img/icons/icon-512.png',
+    image: socialImage,
     colorMode: {
       defaultMode: 'dark', // Set the default mode to dark
       disableSwitch: false, // Allow users to switch between light and dark mode
       respectPrefersColorScheme: false, // Respect the user's OS-level preference
     },
     navbar: {
-      title: 'UUBOYSCY ENGINEERING LOGS',
+      title: siteTitle,
       logo: {
-        alt: 'UUBOYSCY Engineering Logs logo',
+        alt: `${siteTitle} logo`,
         src: 'img/logo.svg',
       },
       items: [
@@ -131,18 +145,38 @@ const config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} uuboyscy. Built with Docusaurus.`,
+      copyright: `${siteByline} · Copyright © ${new Date().getFullYear()} uuboyscy. Built with Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,
       darkTheme: prismThemes.dracula,
     },
     metadata: [
+      { property: 'og:site_name', content: siteTitle },
+      { property: 'og:image:alt', content: `${siteTitle} logo` },
+      { name: 'twitter:image:alt', content: `${siteTitle} logo` },
       { name: 'author', content: 'UUBOY (uuboyscy / 施丞優)' },
-      { name: 'keywords', content: 'data engineering, big data, Python, Java, cloud architecture, consulting' },
     ],
   },
   headTags: [
+    ...[16, 32, 48, 192, 512].map((size) => ({
+      tagName: 'link',
+      attributes: {
+        rel: 'icon',
+        type: 'image/png',
+        sizes: `${size}x${size}`,
+        href: `/img/icons/favicon-${size}x${size}.png`,
+      },
+    })),
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'icon',
+        type: 'image/svg+xml',
+        sizes: 'any',
+        href: '/img/favicon.svg',
+      },
+    },
     {
       tagName: 'link',
       attributes: {
@@ -187,7 +221,7 @@ const config = {
             '@id': 'https://docs.uuboyscy.dev/#person',
             name: 'UUBOY',
             alternateName: ['uuboy', 'uuboyscy', 'Allen Shi', '施丞優'],
-            url: 'https://docs.uuboyscy.dev',
+            url: 'https://docs.uuboyscy.dev/',
             jobTitle: 'Data Engineering Expert',
             sameAs: [
               'https://github.com/uuboyscy',
@@ -199,9 +233,10 @@ const config = {
           {
             '@type': 'WebSite',
             '@id': 'https://docs.uuboyscy.dev/#website',
-            url: 'https://docs.uuboyscy.dev',
-            name: 'UUBOY Engineering Logs',
-            alternateName: ['uuboy', 'uuboyscy', 'UUBOYSCY ENGINEERING LOGS'],
+            url: 'https://docs.uuboyscy.dev/',
+            name: siteTitle,
+            alternateName: [siteByline],
+            image: `https://docs.uuboyscy.dev/${socialImage}`,
             publisher: { '@id': 'https://docs.uuboyscy.dev/#person' },
           },
         ],
@@ -210,6 +245,7 @@ const config = {
   ],
   markdown: {
     mermaid: true,
+    hooks: { onBrokenMarkdownLinks: 'warn' },
   },
   themes: ['@docusaurus/theme-mermaid'],
 };

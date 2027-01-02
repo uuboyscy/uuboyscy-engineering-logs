@@ -1,6 +1,7 @@
 ---
 slug: data-engineering-in-the-ai-era
 title: "Stop Thinking Like a Developer. Start Thinking Like an Architect."
+description: Why data engineers still need to define business metrics, review AI-generated SQL and weigh downstream risks when designing data pipelines.
 authors: [uuboyscy]
 tags: [data-engineering, ai]
 ---

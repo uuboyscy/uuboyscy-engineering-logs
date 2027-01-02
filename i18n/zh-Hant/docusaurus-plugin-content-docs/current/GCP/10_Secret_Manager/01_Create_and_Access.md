@@ -1,8 +1,9 @@
 ---
 sidebar_position: 1
+description: 練習用 Google Cloud 控制台與 gcloud 建立機密、讀取指定版本，並設定工作負載需要的存取權限。
 ---
 
-# Create and Access a Secret
+# 在 Secret Manager 建立與讀取機密
 
 這一篇會使用 Console 與 `gcloud` 建立 Secret，加入第一個版本，再讀取指定的 Secret version。
 

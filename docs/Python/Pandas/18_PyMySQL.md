@@ -1,61 +1,64 @@
 ---
 sidebar_position: 18
+sidebar_label: "PyMySQL"
 ---
 
-# PyMySQL
+# Connect Python to MySQL with PyMySQL
 
-# Preset
+Open a MySQL connection in Python with PyMySQL and execute SQL statements to insert, select and update records.
 
-## Install package
+## Preset
+
+### Install package
 
 ```bash
 pip install pymysql
 ```
 
-## PyMySQL
+### PyMySQL
 
-| **變述及函數** | **用途** |
+| Python | Purpose |
 | --- | --- |
-| conn = pymysql.connect(…) | 與資料庫建立連線，conn為資料庫連線物件 |
-| cursor = conn.cursor() | 建立資料庫游標物件cursor |
-| cursor.execute(s) | 執行SQL指令s |
-| cursor.executemany(s, [(…), (…), …]) | 批量執行SQL指令 |
-| cursor.fetchone() | 獲取下一筆查詢結果 |
-| cursor.fetchmany(n) | 獲取n筆查詢結果 |
-| cursor.fetchall() | 獲取所有查詢結果 |
-| cursor.close() | 關閉游標 |
-| conn.close() | 關閉連線 |
+| `conn = pymysql.connect(…)` | Open a MySQL connection. |
+| `cursor = conn.cursor()` | Create a cursor for this connection. |
+| `cursor.execute(s)` | Run SQL statement `s`. |
+| `cursor.executemany(s, params)` | Run `s` for each set of parameters. |
+| `cursor.fetchone()` | Fetch the next row. |
+| `cursor.fetchmany(n)` | Fetch up to `n` more rows. |
+| `cursor.fetchall()` | Fetch all remaining rows. |
+| `cursor.close()` | Close the cursor. |
+| `conn.close()` | Close the connection. |
 
-![Untitled](PyMySQL/Untitled.png)
+![PyMySQL example](PyMySQL/Untitled.png)
 
-# Sample code
+## Sample code
 
-## Connect to DB
+### Connect to DB
 
 [basic_python_course/part15_dbConnection/00_connectToDB.ipynb at master · uuboyscy/basic_python_course](https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/00_connectToDB.ipynb)
 
-## Execute SQL
+### Execute SQL
 
-### INSERT
+#### INSERT
 
 [basic_python_course/part15_dbConnection/01_executeSQL_INSERT.ipynb at master · uuboyscy/basic_python_course](https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/01_executeSQL_INSERT.ipynb)
 
-### SELECT
+#### SELECT
 
 [basic_python_course/part15_dbConnection/02_executeSQL_SELECT.ipynb at master · uuboyscy/basic_python_course](https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/02_executeSQL_SELECT.ipynb)
 
-### UPDATE
+#### UPDATE
 
 [basic_python_course/part15_dbConnection/03_executeSQL_UPDATE.ipynb at master · uuboyscy/basic_python_course](https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/03_executeSQL_UPDATE.ipynb)
 
-### DELETE
+#### DELETE
 
 [basic_python_course/part15_dbConnection/04_executeSQL_DELETE.ipynb at master · uuboyscy/basic_python_course](https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/04_executeSQL_DELETE.ipynb)
 
-### execute_many()
+#### execute_many()
 
 [basic_python_course/part15_dbConnection/05_executeSQLSimpleExample.ipynb at master · uuboyscy/basic_python_course](https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/05_executeSQLSimpleExample.ipynb)
 
-## Try … catch
+### Try … catch
 
 [basic_python_course/part15_dbConnection/06_executeSQLSimpleExampleWithTryExcept.ipynb at master · uuboyscy/basic_python_course](https://github.com/uuboyscy/basic_python_course/blob/master/part15_dbConnection/06_executeSQLSimpleExampleWithTryExcept.ipynb)

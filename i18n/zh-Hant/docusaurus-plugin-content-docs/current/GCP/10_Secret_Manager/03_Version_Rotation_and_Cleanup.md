@@ -1,8 +1,9 @@
 ---
 sidebar_position: 3
+description: 從新增機密版本、更新應用程式到停用舊版本，了解輪替時如何驗證、回復與清理不再使用的版本。
 ---
 
-# Secret Versions, Rotation, and Cleanup
+# Secret Manager 版本輪替與清理
 
 Secret rotation 不是單純把舊文字改掉。安全的輪替流程要同時處理：新增版本、部署新設定、驗證、停用舊版本、回滾與最後銷毀。
 
