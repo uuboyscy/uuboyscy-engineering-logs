@@ -13,7 +13,7 @@ The following names are just examples; replace them with your own project and bu
 ```text
 PROJECT_ID  = your-project-id
 REGION      = asia-east1
-dataset_id  = tkr101
+dataset_id  = bigquery_tutorial
 BUCKET_NAME = your-globally-unique-bucket-name
 ```
 
@@ -113,7 +113,7 @@ A "folder" in GCS is really just a prefix on the object name. `landing/` looks l
 1. Open **BigQuery**.
 2. In Explorer, find your current project and click **More** next to it.
 3. Select **Create dataset**.
-4. Enter `tkr101` as the dataset ID.
+4. Enter `bigquery_tutorial` as the dataset ID.
 5. Set the data location to `asia-east1`.
 6. Click **Create dataset**.
 
@@ -122,16 +122,21 @@ A "folder" in GCS is really just a prefix on the object name. `landing/` looks l
 ```bash
 bq --location=asia-east1 mk \
   --dataset \
-  PROJECT_ID:tkr101
+  PROJECT_ID:bigquery_tutorial
 ```
 
-## Step 7: Load a Native Table in the Console
+## Step 7: Load a Native Table
 
-1. Next to the `tkr101` dataset, click **More** → **Create table**.
+Load `sell.csv` **once**. Choose **7A** (console) or **7B** (CLI), then go to Step 8.
+Both methods write to `bigquery_tutorial.sales`. If you run `bq load` after the console load, it adds the same four rows again by default.
+
+### 7A. Use the console {#step-7-load-a-native-table-in-the-console}
+
+1. Next to the `bigquery_tutorial` dataset, click **More** → **Create table**.
 2. For the source, select **Google Cloud Storage**.
 3. Select `gs://BUCKET_NAME/landing/sell.csv`.
 4. For the file format, select **CSV**.
-5. For the destination, choose the `tkr101` dataset and enter `sales` as the table name.
+5. For the destination, choose the `bigquery_tutorial` dataset and enter `sales` as the table name.
 6. Use **Native table** as the table type.
 7. Don't rely solely on auto-detect for the schema; confirm the column types yourself:
    - `product_id`: `STRING`
@@ -141,15 +146,17 @@ bq --location=asia-east1 mk \
 8. Under Advanced options, set **Header rows to skip** to `1`.
 9. Click **Create table**.
 
-## Step 8: Load a Native Table with `bq`
+Go to Step 8. Skip 7B.
 
-You can also run the load job from the CLI:
+### 7B. Use the CLI {#step-8-load-a-native-table-with-bq}
+
+Run this command only if you skipped 7A.
 
 ```bash
 bq --location=asia-east1 load \
   --source_format=CSV \
   --skip_leading_rows=1 \
-  PROJECT_ID:tkr101.sales \
+  PROJECT_ID:bigquery_tutorial.sales \
   gs://BUCKET_NAME/landing/sell.csv \
   product_id:STRING,product_name:STRING,category:STRING,price:INT64
 ```
@@ -157,18 +164,33 @@ bq --location=asia-east1 load \
 List the tables in the dataset:
 
 ```bash
-bq ls PROJECT_ID:tkr101
+bq ls PROJECT_ID:bigquery_tutorial
 ```
 
 Check the schema:
 
 ```bash
-bq show PROJECT_ID:tkr101.sales
+bq show PROJECT_ID:bigquery_tutorial.sales
 ```
 
-## Step 9: Verify the Data
+## Step 8: Verify the Data {#step-9-verify-the-data}
 
-In the BigQuery query editor, run Standard SQL:
+In the BigQuery query editor, replace `PROJECT_ID` with your project ID. Count the rows and the different product IDs in the table.
+
+```sql
+SELECT
+  COUNT(*) AS total_rows,
+  COUNT(DISTINCT product_id) AS unique_products
+FROM `PROJECT_ID.bigquery_tutorial.sales`;
+```
+
+| total_rows | unique_products |
+| ---: | ---: |
+| 4 | 4 |
+
+Each product appears once in this CSV. If you see **8 rows but only 4 product IDs**, check whether you loaded the file twice. The average price can stay the same even when every row appears twice.
+
+Now list the products from the highest price to the lowest.
 
 ```sql
 SELECT
@@ -176,11 +198,11 @@ SELECT
   product_name,
   category,
   price
-FROM `PROJECT_ID.tkr101.sales`
+FROM `PROJECT_ID.bigquery_tutorial.sales`
 ORDER BY price DESC;
 ```
 
-You can also check the row count and price statistics first:
+Check the count and prices for each category.
 
 ```sql
 SELECT
@@ -188,7 +210,7 @@ SELECT
   COUNT(*) AS product_count,
   AVG(price) AS average_price,
   MAX(price) AS highest_price
-FROM `PROJECT_ID.tkr101.sales`
+FROM `PROJECT_ID.bigquery_tutorial.sales`
 GROUP BY category
 ORDER BY product_count DESC;
 ```
@@ -216,7 +238,7 @@ Confirm the account you're signed in with has the necessary BigQuery and Cloud S
 Once you're done practicing, check for and delete any datasets, tables, buckets, and other cloud resources you no longer need:
 
 ```bash
-bq rm -r -f PROJECT_ID:tkr101
+bq rm -r -f PROJECT_ID:bigquery_tutorial
 # After confirming the bucket has nothing worth keeping, run:
 gcloud storage rm --recursive gs://BUCKET_NAME
 ```
