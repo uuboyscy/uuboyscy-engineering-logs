@@ -14,7 +14,7 @@ description: 透過 Google Cloud 控制台或 CLI 建立 BigQuery 資料集，�
 ```text
 PROJECT_ID  = your-project-id
 REGION      = asia-east1
-dataset_id  = tkr101
+dataset_id  = bigquery_tutorial
 BUCKET_NAME = your-globally-unique-bucket-name
 ```
 
@@ -114,7 +114,7 @@ GCS 的資料夾只是 object name 的前綴。`landing/` 看起來像資料夾�
 1. 開啟 **BigQuery**。
 2. 在 Explorer 找到目前的 Project，點選旁邊的 **More**。
 3. 選擇 **Create dataset**。
-4. Dataset ID 輸入 `tkr101`。
+4. Dataset ID 輸入 `bigquery_tutorial`。
 5. Data location 選擇 `asia-east1`。
 6. 點選 **Create dataset**。
 
@@ -123,21 +123,21 @@ GCS 的資料夾只是 object name 的前綴。`landing/` 看起來像資料夾�
 ```bash
 bq --location=asia-east1 mk \
   --dataset \
-  PROJECT_ID:tkr101
+  PROJECT_ID:bigquery_tutorial
 ```
 
 ## Step 7: Load a Native Table
 
 `sell.csv` **只要載入一次**。請從 **7A（Console）** 和 **7B（CLI）** 選一種方式，完成後直接到第 8 步。
-兩種方式都會寫入 `tkr101.sales`。如果在 Console 載入後又執行 `bq load`，預設會把同樣的 4 筆資料再加一次。
+兩種方式都會寫入 `bigquery_tutorial.sales`。如果在 Console 載入後又執行 `bq load`，預設會把同樣的 4 筆資料再加一次。
 
 ### 7A. Use the console {#step-7-load-a-native-table-in-the-console}
 
-1. 在 Dataset `tkr101` 旁點選 **More** → **Create table**。
+1. 在 Dataset `bigquery_tutorial` 旁點選 **More** → **Create table**。
 2. Source 選擇 **Google Cloud Storage**。
 3. 選取 `gs://BUCKET_NAME/landing/sell.csv`。
 4. File format 選擇 **CSV**。
-5. Destination 選擇 Dataset `tkr101`，Table 輸入 `sales`。
+5. Destination 選擇 Dataset `bigquery_tutorial`，Table 輸入 `sales`。
 6. Table type 使用 **Native table**。
 7. Schema 不要只依賴 Auto-detect，請確認欄位型別：
    - `product_id`: `STRING`
@@ -157,7 +157,7 @@ bq --location=asia-east1 mk \
 bq --location=asia-east1 load \
   --source_format=CSV \
   --skip_leading_rows=1 \
-  PROJECT_ID:tkr101.sales \
+  PROJECT_ID:bigquery_tutorial.sales \
   gs://BUCKET_NAME/landing/sell.csv \
   product_id:STRING,product_name:STRING,category:STRING,price:INT64
 ```
@@ -165,13 +165,13 @@ bq --location=asia-east1 load \
 查看 Dataset 中的資料表：
 
 ```bash
-bq ls PROJECT_ID:tkr101
+bq ls PROJECT_ID:bigquery_tutorial
 ```
 
 查看 Schema：
 
 ```bash
-bq show PROJECT_ID:tkr101.sales
+bq show PROJECT_ID:bigquery_tutorial.sales
 ```
 
 ## Step 8: Verify the Data {#step-9-verify-the-data}
@@ -182,7 +182,7 @@ bq show PROJECT_ID:tkr101.sales
 SELECT
   COUNT(*) AS total_rows,
   COUNT(DISTINCT product_id) AS unique_products
-FROM `PROJECT_ID.tkr101.sales`;
+FROM `PROJECT_ID.bigquery_tutorial.sales`;
 ```
 
 | total_rows | unique_products |
@@ -199,7 +199,7 @@ SELECT
   product_name,
   category,
   price
-FROM `PROJECT_ID.tkr101.sales`
+FROM `PROJECT_ID.bigquery_tutorial.sales`
 ORDER BY price DESC;
 ```
 
@@ -211,7 +211,7 @@ SELECT
   COUNT(*) AS product_count,
   AVG(price) AS average_price,
   MAX(price) AS highest_price
-FROM `PROJECT_ID.tkr101.sales`
+FROM `PROJECT_ID.bigquery_tutorial.sales`
 GROUP BY category
 ORDER BY product_count DESC;
 ```
@@ -239,7 +239,7 @@ ORDER BY product_count DESC;
 完成練習後，依序檢查並刪除不需要的 Dataset、Table、bucket 與其他雲端資源：
 
 ```bash
-bq rm -r -f PROJECT_ID:tkr101
+bq rm -r -f PROJECT_ID:bigquery_tutorial
 # 確認 bucket 內沒有需要保留的資料後，再執行：
 gcloud storage rm --recursive gs://BUCKET_NAME
 ```
